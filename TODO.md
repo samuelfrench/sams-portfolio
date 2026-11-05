@@ -5,6 +5,11 @@
 
 - [ ] Emit GA4 events named `JS Error` and `Unhandled Rejection` with event category `Error` on `sams-portfolio.fly.dev` (property `sams-portfolio`, GA4 property `551683979`). Register an event-scoped custom dimension `event_category` if the Data API rejects `customEvent:event_category`. The 2026-10-26 21:08 CT traffic-report collect stored this property's 7-day `clientErrors` series as `error` (GA4 report failed (InvalidArgument); other reports remain available.). That is not a measured zero. Coffee Explorer is the working reference from that same collect: status `available`, 14 rows, host `mycoffeeexplorer.com`. Done when a later collect shows `errorDaily.status` `available` for this property. A complete empty series counts as a measured zero. `InvalidArgument` stays a gap. Do not copy Coffee route recovery, 404s, or per-day error labels. No application code was changed when this note was added. <!-- client-error-events-20261026 -->
 
+## Deploy trigger
+
+- [x] 2026-11-04: `.github/workflows/fly-deploy.yml` push trigger now has `paths-ignore` (`**/*.md`, `docs/**`, `TODO*`), so docs-only pushes no longer run the Fly deploy. When a commit adds another non-shipping path, extend that list in the same commit.
+- [ ] GitHub Pages (legacy branch build from `main` `/`, served at `https://samuelfrench.github.io/sams-portfolio/`) still runs the GitHub-managed `pages-build-deployment` on every push to `main`, including docs-only pushes; `paths-ignore` cannot filter it (observed: run `32962339402` for docs commit `406ea28`). Canonical site is `sams-portfolio.fly.dev`. Fix: switch Pages to a workflow build with the same `paths-ignore`, or disable Pages if the github.io copy has no traffic (check GA4/GSC first). Not done 2026-11-04.
+
 ## Active Goal
 - [~] Improve the portfolio with modest content updates and stronger styling.
 
