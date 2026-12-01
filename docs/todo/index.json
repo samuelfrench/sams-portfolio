@@ -1,20 +1,5 @@
 [
   {
-    "path": "docs/todo/analytics/ga4-client-errors.md",
-    "slug": "ga4-client-errors",
-    "title": "Report browser errors to GA4",
-    "status": "now",
-    "area": "analytics",
-    "due": null,
-    "updated": "2026-12-01",
-    "owner": "agent",
-    "brief": "Add the two events on the canonical host and verify payloads and the exact-host collector.",
-    "refs": [
-      "index.html"
-    ],
-    "test": null
-  },
-  {
     "path": "docs/todo/ci/legacy-pages-build.md",
     "slug": "legacy-pages-build",
     "title": "Route legacy Pages builds through an explicit workflow",
@@ -26,22 +11,6 @@
     "brief": "The legacy GitHub Pages build still runs on every main push. Switching its source requires the repository’s publishing setting.",
     "refs": [
       ".github/workflows/fly-deploy.yml"
-    ],
-    "test": null
-  },
-  {
-    "path": "docs/todo/content/featured-project-evidence.md",
-    "slug": "featured-project-evidence",
-    "title": "Show real examples from featured projects",
-    "status": "now",
-    "area": "content",
-    "due": null,
-    "updated": "2026-12-01",
-    "owner": "agent",
-    "brief": "Use screenshots captured from two owned live products.",
-    "refs": [
-      "index.html",
-      "styles.css"
     ],
     "test": null
   },
@@ -61,15 +30,30 @@
     "test": null
   },
   {
-    "path": "docs/todo/content/portfolio-polish.md",
-    "slug": "portfolio-polish",
-    "title": "Refresh the portfolio’s featured project presentation",
-    "status": "now",
+    "path": "docs/todo/done/analytics/ga4-client-errors.md",
+    "slug": "ga4-client-errors",
+    "title": "Report browser errors to GA4",
+    "status": "done",
+    "area": "analytics",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Fly v28 serves both listeners and the exact-host historical collector is available.",
+    "refs": [
+      "index.html"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/done/content/featured-project-evidence.md",
+    "slug": "featured-project-evidence",
+    "title": "Show real examples from featured projects",
+    "status": "done",
     "area": "content",
     "due": null,
     "updated": "2026-12-01",
     "owner": "agent",
-    "brief": "Use recent verified product evidence and retain the existing visual style.",
+    "brief": "Two real screenshots are visible in the public featured cards.",
     "refs": [
       "index.html",
       "styles.css"
@@ -92,15 +76,31 @@
     "test": null
   },
   {
-    "path": "docs/todo/infra/project-link-monitor.md",
-    "slug": "project-link-monitor",
-    "title": "Periodically verify project destination links",
-    "status": "next",
-    "area": "infra",
+    "path": "docs/todo/done/content/portfolio-polish.md",
+    "slug": "portfolio-polish",
+    "title": "Refresh the portfolio’s featured project presentation",
+    "status": "done",
+    "area": "content",
     "due": null,
     "updated": "2026-12-01",
     "owner": "agent",
-    "brief": "Audit existing outbound project links and record availability changes.",
+    "brief": "The featured cards now show real work and preserve shareable section URLs.",
+    "refs": [
+      "index.html",
+      "styles.css"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/infra/project-link-monitor.md",
+    "slug": "project-link-monitor",
+    "title": "Periodically verify project destination links",
+    "status": "scheduled",
+    "area": "infra",
+    "due": "2026-12-07",
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Check the first natural weekly run on December 7 at 06:20 CT.",
     "refs": [
       "index.html"
     ],
