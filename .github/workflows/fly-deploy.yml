@@ -9,6 +9,8 @@ on:
       - '**/*.md'
       - 'docs/**'
       - 'TODO*'
+      - 'scripts/**'
+      - '.github/workflows/todo.yml'
 jobs:
   deploy:
     name: Deploy app
@@ -16,6 +18,7 @@ jobs:
     concurrency: deploy-group    # optional: ensure only one action runs at a time
     steps:
       - uses: actions/checkout@v4
+      - run: node --test scripts/check-instrumentation.test.mjs
       - uses: superfly/flyctl-actions/setup-flyctl@master
       - run: flyctl deploy --remote-only
         env:

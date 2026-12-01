@@ -61,21 +61,6 @@
     "test": null
   },
   {
-    "path": "docs/todo/content/pdf-merge-public-link.md",
-    "slug": "pdf-merge-public-link",
-    "title": "Reconcile the retired PDF Merge public link",
-    "status": "next",
-    "area": "content",
-    "due": null,
-    "updated": "2026-12-01",
-    "owner": "agent",
-    "brief": "Check the existing owner nonrenewal decision before changing links.",
-    "refs": [
-      "index.html"
-    ],
-    "test": null
-  },
-  {
     "path": "docs/todo/content/portfolio-polish.md",
     "slug": "portfolio-polish",
     "title": "Refresh the portfolio’s featured project presentation",
@@ -88,6 +73,21 @@
     "refs": [
       "index.html",
       "styles.css"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/done/content/pdf-merge-public-link.md",
+    "slug": "pdf-merge-public-link",
+    "title": "Reconcile the retired PDF Merge public link",
+    "status": "done",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Sam decided to let the domain expire. The project is listed without a live link.",
+    "refs": [
+      "index.html"
     ],
     "test": null
   },
