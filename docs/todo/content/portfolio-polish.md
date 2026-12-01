@@ -18,3 +18,5 @@ test: null
 - [~] Improve the portfolio with modest content updates and stronger styling.
 
 The existing project grid now includes two real screenshots, with captions and attribution. Coffee and RV descriptions replace old launch counts with facts readers can verify on the linked products. Verify the combined app release on desktop and mobile before closing.
+
+Native section links now preserve the target hash and the existing CSS-controlled scroll behavior. This also uses the site’s existing reduced-motion CSS.
