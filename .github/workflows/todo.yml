@@ -1,0 +1,34 @@
+name: TODO checks
+
+on:
+  push:
+    paths:
+      - 'AGENTS.md'
+      - 'TODO.md'
+      - 'TODO-archive.md'
+      - 'docs/todo/**'
+      - 'scripts/todo/**'
+      - '.github/workflows/todo.yml'
+  pull_request:
+    paths:
+      - 'AGENTS.md'
+      - 'TODO.md'
+      - 'TODO-archive.md'
+      - 'docs/todo/**'
+      - 'scripts/todo/**'
+      - '.github/workflows/todo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  todo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test scripts/todo/__tests__/*.test.mjs
+      - run: node scripts/todo/build.mjs --check

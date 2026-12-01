@@ -1,0 +1,109 @@
+[
+  {
+    "path": "docs/todo/analytics/ga4-client-errors.md",
+    "slug": "ga4-client-errors",
+    "title": "Report browser errors to GA4",
+    "status": "now",
+    "area": "analytics",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Add the two events on the canonical host and verify payloads and the exact-host collector.",
+    "refs": [
+      "index.html"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/ci/legacy-pages-build.md",
+    "slug": "legacy-pages-build",
+    "title": "Route legacy Pages builds through an explicit workflow",
+    "status": "waiting-sam",
+    "area": "ci",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "sam",
+    "brief": "The legacy GitHub Pages build still runs on every main push. Switching its source requires the repository’s publishing setting.",
+    "refs": [
+      ".github/workflows/fly-deploy.yml"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/content/featured-project-evidence.md",
+    "slug": "featured-project-evidence",
+    "title": "Show real examples from featured projects",
+    "status": "now",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Use screenshots captured from two owned live products.",
+    "refs": [
+      "index.html",
+      "styles.css"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/content/linkedin-profile.md",
+    "slug": "linkedin-profile",
+    "title": "Add Sam’s approved LinkedIn profile link",
+    "status": "waiting-sam",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "sam",
+    "brief": "Publish the exact profile URL when Sam chooses to list it.",
+    "refs": [
+      "index.html"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/content/pdf-merge-public-link.md",
+    "slug": "pdf-merge-public-link",
+    "title": "Reconcile the retired PDF Merge public link",
+    "status": "next",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Check the existing owner nonrenewal decision before changing links.",
+    "refs": [
+      "index.html"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/content/portfolio-polish.md",
+    "slug": "portfolio-polish",
+    "title": "Refresh the portfolio’s featured project presentation",
+    "status": "now",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Use recent verified product evidence and retain the existing visual style.",
+    "refs": [
+      "index.html",
+      "styles.css"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/infra/project-link-monitor.md",
+    "slug": "project-link-monitor",
+    "title": "Periodically verify project destination links",
+    "status": "next",
+    "area": "infra",
+    "due": null,
+    "updated": "2026-12-01",
+    "owner": "agent",
+    "brief": "Audit existing outbound project links and record availability changes.",
+    "refs": [
+      "index.html"
+    ],
+    "test": null
+  }
+]
