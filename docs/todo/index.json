@@ -18,12 +18,12 @@
     "path": "docs/todo/ci/legacy-pages-build.md",
     "slug": "legacy-pages-build",
     "title": "Route legacy Pages builds through an explicit workflow",
-    "status": "waiting-sam",
+    "status": "scheduled",
     "area": "ci",
-    "due": null,
-    "updated": "2026-12-01",
-    "owner": "sam",
-    "brief": "The legacy GitHub Pages build still runs on every main push. Switching its source requires the repository’s publishing setting.",
+    "due": "2026-12-03",
+    "updated": "2026-12-02",
+    "owner": "agent",
+    "brief": "Agent decision (2026-12-02, autopilot): Add an explicit Pages workflow and switch the repository Pages source to GitHub Actions through the API, after recording the current source.",
     "refs": [
       ".github/workflows/fly-deploy.yml"
     ],

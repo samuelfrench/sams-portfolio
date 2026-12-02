@@ -12,12 +12,11 @@
 
 ## Waiting on Sam
 
-- [ ] Route legacy Pages builds through an explicit workflow — The legacy GitHub Pages build still runs on every main push. Switching its source requires the repository’s publishing setting. · _ci_ · [details](docs/todo/ci/legacy-pages-build.md)
 - [ ] Add Sam’s approved LinkedIn profile link — Publish the exact profile URL when Sam chooses to list it. · _content_ · [details](docs/todo/content/linkedin-profile.md)
 
 ## Scheduled (by due date)
 
-_None._
+- [ ] Route legacy Pages builds through an explicit workflow — Agent decision (2026-12-02, autopilot): Add an explicit Pages workflow and switch the repository Pages source to GitHub Actions through the API, after recording the current source. · due 2026-12-03 · _ci_ · [details](docs/todo/ci/legacy-pages-build.md)
 
 ## Next
 
