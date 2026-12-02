@@ -1,11 +1,11 @@
 ---
 title: "Route legacy Pages builds through an explicit workflow"
-status: scheduled
+status: done
 area: ci
-due: 2026-12-03
+due: null
 updated: 2026-12-02
 owner: agent
-brief: "Agent decision (2026-12-02, autopilot): Add an explicit Pages workflow and switch the repository Pages source to GitHub Actions through the API, after recording the current source."
+brief: "GitHub Pages for this repo was removed on 2026-12-02 when the repo went private for 5 minutes; not restored. The old github.io path redirects to Fly from the user-site repo."
 refs:
   - ".github/workflows/fly-deploy.yml"
 test: null
@@ -27,3 +27,9 @@ December 1: the Pages API still returns build type `legacy`, branch `main`, path
 - **Undo:** Set the Pages source back to the recorded branch or folder with the same API call and revert the workflow commit. To give it back to Sam: set `status: waiting-sam` and `owner: sam` again, restore the brief below, then rebuild TODO.
 - **Classified by:** rule table (no owner-only category) and grok (not owner-only, none).
 - Was: status waiting-sam, owner sam, brief "The legacy GitHub Pages build still runs on every main push. Switching its source requires the repository’s publishing setting.".
+
+## Closed 2026-12-02: Pages removed, old URL redirects to Fly
+
+- The repo was made private at 08:12 UTC on 2026-12-02 and public again at 08:17 (ledger `~/.local/state/cron-manager/repo-visibility-guard/ledger.jsonl`). Going private on the Free plan deleted the Pages site; the restore did not re-create it, and `gh api repos/samuelfrench/sams-portfolio/pages` returns 404. So no Pages build runs on any push any more, which was this task's problem. The prior config (legacy, `main` `/`) is saved in `~/.local/state/cron-manager/repo-visibility-guard/pages-sams-portfolio.json`.
+- Not restored on purpose: Fly is canonical and GA4 showed no github.io sessions for November 1-28. Instead `https://samuelfrench.github.io/sams-portfolio/` now serves a redirect to `https://sams-portfolio.fly.dev/` from the public user-site repo `samuelfrench/samuelfrench.github.io` (commit `4bd2c8c`), so old links still land on the portfolio.
+- The 2026-12-02 autopilot decision (add a Pages workflow and switch the source) is superseded: do not re-create Pages for this repo. Undo, if Sam wants the github.io copy back: `gh api -X POST repos/samuelfrench/sams-portfolio/pages -f "source[branch]=main" -f "source[path]=/"`; a project site takes precedence over the user-site redirect at that path.

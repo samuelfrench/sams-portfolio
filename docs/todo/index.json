@@ -15,21 +15,6 @@
     "test": null
   },
   {
-    "path": "docs/todo/ci/legacy-pages-build.md",
-    "slug": "legacy-pages-build",
-    "title": "Route legacy Pages builds through an explicit workflow",
-    "status": "scheduled",
-    "area": "ci",
-    "due": "2026-12-03",
-    "updated": "2026-12-02",
-    "owner": "agent",
-    "brief": "Agent decision (2026-12-02, autopilot): Add an explicit Pages workflow and switch the repository Pages source to GitHub Actions through the API, after recording the current source.",
-    "refs": [
-      ".github/workflows/fly-deploy.yml"
-    ],
-    "test": null
-  },
-  {
     "path": "docs/todo/content/featured-project-evidence.md",
     "slug": "featured-project-evidence",
     "title": "Show real examples from featured projects",
@@ -77,6 +62,21 @@
     "test": null
   },
   {
+    "path": "docs/todo/done/ci/legacy-pages-build.md",
+    "slug": "legacy-pages-build",
+    "title": "Route legacy Pages builds through an explicit workflow",
+    "status": "done",
+    "area": "ci",
+    "due": null,
+    "updated": "2026-12-02",
+    "owner": "agent",
+    "brief": "GitHub Pages for this repo was removed on 2026-12-02 when the repo went private for 5 minutes; not restored. The old github.io path redirects to Fly from the user-site repo.",
+    "refs": [
+      ".github/workflows/fly-deploy.yml"
+    ],
+    "test": null
+  },
+  {
     "path": "docs/todo/done/content/pdf-merge-public-link.md",
     "slug": "pdf-merge-public-link",
     "title": "Reconcile the retired PDF Merge public link",
@@ -98,7 +98,7 @@
     "status": "next",
     "area": "infra",
     "due": null,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "owner": "agent",
     "brief": "Audit existing outbound project links and record availability changes.",
     "refs": [
