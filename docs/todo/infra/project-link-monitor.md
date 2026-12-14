@@ -1,14 +1,15 @@
 ---
 title: "Periodically verify project destination links"
-status: next
+status: waiting-sam
 area: infra
 due: null
-updated: 2026-12-02
-owner: agent
-brief: "Audit existing outbound project links and record availability changes."
+updated: 2026-12-14
+owner: sam
+brief: "The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision."
 refs:
   - "index.html"
-test: null
+  - "scripts/check-project-links.py"
+test: "node scripts/todo/build.mjs --check"
 ---
 
 
@@ -18,3 +19,15 @@ test: null
 December 1 direct check: all 28 existing project card links returned HTTP 200, including imgstopdf.com. The audited URLs are in the dated private `sams-portfolio/links-before.json`. The proposed weekly local cron runs the standard-library checker against links published on Fly and alerts on HTTP failures and host changes.
 
 December 2 repo-privacy follow-up: Sam made 32 repos private on 2026-12-02 (allowlist `~/.config/repo-visibility/public-allowlist.json`), so five card links returned anonymous HTTP 404: GitHub for Verbal Direction, Zoom Auto, Claude Indicator, Business Plan Refiner and RV Appliance Code Atlas. All five were removed from `index.html`; RV Appliance Code Atlas keeps its Live Site link, and the four cards left without links drop the empty `project-links` block, matching TowerStrike and PDF Merge. The remaining GitHub links (freddys-game, sams-cactus-garden, profile) are allowlisted public repos and returned 200. Never fix a link to a private repo by making the repo public; remove or replace the link. A monitor should also flag any `github.com/samuelfrench/<repo>` link whose repo is not on the allowlist.
+
+## December 14 audit diagnosis — accepted retirement
+
+The natural `cron:sams-portfolio-links` run finished at `2026-12-14T12:20:04.410356+00:00` with exit 1. Its native log, `/home/sam/.local/state/sams-portfolio-links/cron.log`, reports 23 destinations: 22 returned HTTP 200 on the original host; only `https://imgstopdf.com` failed with `URLError`. A bounded diagnostic using the installed `/usr/bin/python3` and the checker's User-Agent reproduced `gaierror(-2, 'Name or service not known')` and `URLError: [Errno -2] Name or service not known`. This was a targeted read, not a replay of the scheduled audit.
+
+The failure follows Sam's explicit November 5 decision to let `imgstopdf.com` and `mergepdfnow.com` lapse on December 11 and clean up afterwards. Authority is recorded in `/home/sam/claude-workspace/portfolio-watch/docs/todo/done/billing/domain-autorenew-off.md`; retirement work remains owned by `/home/sam/claude-workspace/portfolio-watch/docs/todo/infra/retire-pdf-tool-sites-after-lapse.md`. This repository already records that decision in `docs/todo/done/content/pdf-merge-public-link.md`. The Image to PDF card still links to the expired domain at `index.html:774`; the checker correctly reports that published destination as unavailable.
+
+Disposition: `owner-hold`, following the repair worker's explicit rule for failures directly caused by a person's decision. Preserve nonrenewal; do not renew the domain, restore DNS, reactivate the retired site, substitute its Fly alias, suppress the failing check, or change the audit's schedule. This status records an existing decision, not a new request for credentials or payment. Removing the obsolete portfolio link is ordinary presentation cleanup and does not require renewal; it was left unchanged in this diagnosis-only disposition.
+
+Installed route checked: user crontab line 267 runs at `20 6 * * 1`, from `/home/sam/claude-workspace/sams-portfolio`, through `explorer-pipeline/automation/cron_entry.py` with state directory `/home/sam/.local/state/sams-portfolio-links`, then `timeout --signal=TERM --kill-after=15s 140s /usr/bin/python3 scripts/check-project-links.py`. Installed source and this worktree match at diagnosis revision `47ce7524e7d1dae22168a7bdde8131410ba3ee12`. No STOP or breaker file was present in the lane state directory. No provider settings, resource limits, schedules, services or remote account state changed. No job replay or deployment was performed; a successful subsequent natural run is unverified.
+
+Resume from this task if the hold or task changes: reconcile the Image to PDF card with the accepted retirement, run the instrumentation and generated-TODO checks, and use the existing Fly deployment path if `index.html` changes. Keep domain restoration and destructive resource cleanup outside this task. Retained diagnosis: `/home/sam/.local/state/headroom-repair/runs/20261214T123240.838733Z`. The Headroom repair runner should stop repeat diagnosis of this incident while this waiting-sam record is unchanged.

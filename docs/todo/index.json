@@ -95,15 +95,16 @@
     "path": "docs/todo/infra/project-link-monitor.md",
     "slug": "project-link-monitor",
     "title": "Periodically verify project destination links",
-    "status": "next",
+    "status": "waiting-sam",
     "area": "infra",
     "due": null,
-    "updated": "2026-12-02",
-    "owner": "agent",
-    "brief": "Audit existing outbound project links and record availability changes.",
+    "updated": "2026-12-14",
+    "owner": "sam",
+    "brief": "The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision.",
     "refs": [
-      "index.html"
+      "index.html",
+      "scripts/check-project-links.py"
     ],
-    "test": null
+    "test": "node scripts/todo/build.mjs --check"
   }
 ]

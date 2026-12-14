@@ -13,6 +13,7 @@
 ## Waiting on Sam
 
 - [ ] Add Sam’s approved LinkedIn profile link — Publish the exact profile URL when Sam chooses to list it. · _content_ · [details](docs/todo/content/linkedin-profile.md)
+- [ ] Periodically verify project destination links — The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision. · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
 
 ## Scheduled (by due date)
 
@@ -20,7 +21,7 @@ _None._
 
 ## Next
 
-- [ ] Periodically verify project destination links — Audit existing outbound project links and record availability changes. · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
+_None._
 
 ## Ideas
 
