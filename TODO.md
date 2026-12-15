@@ -13,11 +13,10 @@
 ## Waiting on Sam
 
 - [ ] Add Sam’s approved LinkedIn profile link — Publish the exact profile URL when Sam chooses to list it. · _content_ · [details](docs/todo/content/linkedin-profile.md)
-- [ ] Periodically verify project destination links — The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision. · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
 
 ## Scheduled (by due date)
 
-_None._
+- [ ] Periodically verify project destination links — Agent decision (2026-12-15, autopilot): Run the periodic destination-link audit and report imgstopdf.com's lapse while preserving Sam's nonrenewal decision without renewing the domain or changing account settings. · due 2026-12-16 · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
 
 ## Next
 

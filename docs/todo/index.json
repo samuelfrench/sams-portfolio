@@ -95,12 +95,12 @@
     "path": "docs/todo/infra/project-link-monitor.md",
     "slug": "project-link-monitor",
     "title": "Periodically verify project destination links",
-    "status": "waiting-sam",
+    "status": "scheduled",
     "area": "infra",
-    "due": null,
-    "updated": "2026-12-14",
-    "owner": "sam",
-    "brief": "The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision.",
+    "due": "2026-12-16",
+    "updated": "2026-12-15",
+    "owner": "agent",
+    "brief": "Agent decision (2026-12-15, autopilot): Run the periodic destination-link audit and report imgstopdf.com's lapse while preserving Sam's nonrenewal decision without renewing the domain or changing account settings.",
     "refs": [
       "index.html",
       "scripts/check-project-links.py"

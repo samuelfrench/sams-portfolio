@@ -1,11 +1,11 @@
 ---
 title: "Periodically verify project destination links"
-status: waiting-sam
+status: scheduled
 area: infra
-due: null
-updated: 2026-12-14
-owner: sam
-brief: "The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision."
+due: 2026-12-16
+updated: 2026-12-15
+owner: agent
+brief: "Agent decision (2026-12-15, autopilot): Run the periodic destination-link audit and report imgstopdf.com's lapse while preserving Sam's nonrenewal decision without renewing the domain or changing account settings."
 refs:
   - "index.html"
   - "scripts/check-project-links.py"
@@ -31,3 +31,11 @@ Disposition: `owner-hold`, following the repair worker's explicit rule for failu
 Installed route checked: user crontab line 267 runs at `20 6 * * 1`, from `/home/sam/claude-workspace/sams-portfolio`, through `explorer-pipeline/automation/cron_entry.py` with state directory `/home/sam/.local/state/sams-portfolio-links`, then `timeout --signal=TERM --kill-after=15s 140s /usr/bin/python3 scripts/check-project-links.py`. Installed source and this worktree match at diagnosis revision `47ce7524e7d1dae22168a7bdde8131410ba3ee12`. No STOP or breaker file was present in the lane state directory. No provider settings, resource limits, schedules, services or remote account state changed. No job replay or deployment was performed; a successful subsequent natural run is unverified.
 
 Resume from this task if the hold or task changes: reconcile the Image to PDF card with the accepted retirement, run the instrumentation and generated-TODO checks, and use the existing Fly deployment path if `index.html` changes. Keep domain restoration and destructive resource cleanup outside this task. Retained diagnosis: `/home/sam/.local/state/headroom-repair/runs/20261214T123240.838733Z`. The Headroom repair runner should stop repeat diagnosis of this incident while this waiting-sam record is unchanged.
+
+## Decision autopilot 2026-12-15 (cron:decision-triage)
+
+- **Decision (agent, most reversible option):** Run the periodic destination-link audit and report imgstopdf.com's lapse while preserving Sam's nonrenewal decision without renewing the domain or changing account settings.
+- **Why:** Read-only link verification and reporting are agent work, and preserving the existing nonrenewal decision requires no new owner action.
+- **Undo:** Disable or revert the link-monitor change and remove its scheduled check; the audit itself changes no external state. To give it back to Sam: set `status: waiting-sam` and `owner: sam` again, restore the brief below, then rebuild TODO.
+- **Classified by:** rule table (no owner-only category) and deepseek (not owner-only, none).
+- Was: status waiting-sam, owner sam, brief "The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision.".
