@@ -9,6 +9,7 @@
 - [ ] Report browser errors to GA4 — Add the two events on the canonical host and verify payloads and the exact-host collector. · _analytics_ · [details](docs/todo/analytics/ga4-client-errors.md)
 - [ ] Refresh the portfolio’s featured project presentation — Use recent verified product evidence and retain the existing visual style. · _content_ · [details](docs/todo/content/portfolio-polish.md)
 - [ ] Show real examples from featured projects — Use screenshots captured from two owned live products. · _content_ · [details](docs/todo/content/featured-project-evidence.md)
+- [ ] Periodically verify project destination links — Verify the 22 remaining live project links after removing the retired Image to PDF card. · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
 
 ## Waiting on Sam
 
@@ -16,7 +17,7 @@
 
 ## Scheduled (by due date)
 
-- [ ] Periodically verify project destination links — Agent decision (2026-12-15, autopilot): Run the periodic destination-link audit and report imgstopdf.com's lapse while preserving Sam's nonrenewal decision without renewing the domain or changing account settings. · due 2026-12-16 · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
+_None._
 
 ## Next
 

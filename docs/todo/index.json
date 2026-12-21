@@ -95,12 +95,12 @@
     "path": "docs/todo/infra/project-link-monitor.md",
     "slug": "project-link-monitor",
     "title": "Periodically verify project destination links",
-    "status": "scheduled",
+    "status": "now",
     "area": "infra",
-    "due": "2026-12-16",
-    "updated": "2026-12-15",
+    "due": null,
+    "updated": "2026-12-21",
     "owner": "agent",
-    "brief": "Agent decision (2026-12-15, autopilot): Run the periodic destination-link audit and report imgstopdf.com's lapse while preserving Sam's nonrenewal decision without renewing the domain or changing account settings.",
+    "brief": "Verify the 22 remaining live project links after removing the retired Image to PDF card.",
     "refs": [
       "index.html",
       "scripts/check-project-links.py"

@@ -1,11 +1,11 @@
 ---
 title: "Periodically verify project destination links"
-status: scheduled
+status: now
 area: infra
-due: 2026-12-16
-updated: 2026-12-15
+due: null
+updated: 2026-12-21
 owner: agent
-brief: "Agent decision (2026-12-15, autopilot): Run the periodic destination-link audit and report imgstopdf.com's lapse while preserving Sam's nonrenewal decision without renewing the domain or changing account settings."
+brief: "Verify the 22 remaining live project links after removing the retired Image to PDF card."
 refs:
   - "index.html"
   - "scripts/check-project-links.py"
@@ -39,3 +39,7 @@ Resume from this task if the hold or task changes: reconcile the Image to PDF ca
 - **Undo:** Disable or revert the link-monitor change and remove its scheduled check; the audit itself changes no external state. To give it back to Sam: set `status: waiting-sam` and `owner: sam` again, restore the brief below, then rebuild TODO.
 - **Classified by:** rule table (no owner-only category) and deepseek (not owner-only, none).
 - Was: status waiting-sam, owner sam, brief "The audit reports imgstopdf.com's accepted domain lapse; preserve Sam's November 5 nonrenewal decision.".
+
+## December 21
+
+The audit found one broken destination among 23 links. The Image to PDF domain is retired, so the project card has been removed. The weekly check still visits every listed project. Run `python3 scripts/check-project-links.py` after deployment and verify all 22 remaining links.
