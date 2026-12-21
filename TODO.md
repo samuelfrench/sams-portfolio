@@ -9,7 +9,6 @@
 - [ ] Report browser errors to GA4 — Add the two events on the canonical host and verify payloads and the exact-host collector. · _analytics_ · [details](docs/todo/analytics/ga4-client-errors.md)
 - [ ] Refresh the portfolio’s featured project presentation — Use recent verified product evidence and retain the existing visual style. · _content_ · [details](docs/todo/content/portfolio-polish.md)
 - [ ] Show real examples from featured projects — Use screenshots captured from two owned live products. · _content_ · [details](docs/todo/content/featured-project-evidence.md)
-- [ ] Periodically verify project destination links — Verify the 22 remaining live project links after removing the retired Image to PDF card. · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
 
 ## Waiting on Sam
 
@@ -17,7 +16,7 @@
 
 ## Scheduled (by due date)
 
-_None._
+- [ ] Periodically verify project destination links — All 22 listed project links passed on December 21. The weekly check is active. · due 2026-12-28 · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
 
 ## Next
 

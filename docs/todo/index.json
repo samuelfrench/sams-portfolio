@@ -95,12 +95,12 @@
     "path": "docs/todo/infra/project-link-monitor.md",
     "slug": "project-link-monitor",
     "title": "Periodically verify project destination links",
-    "status": "now",
+    "status": "scheduled",
     "area": "infra",
-    "due": null,
+    "due": "2026-12-28",
     "updated": "2026-12-21",
     "owner": "agent",
-    "brief": "Verify the 22 remaining live project links after removing the retired Image to PDF card.",
+    "brief": "All 22 listed project links passed on December 21. The weekly check is active.",
     "refs": [
       "index.html",
       "scripts/check-project-links.py"

@@ -1,11 +1,11 @@
 ---
 title: "Periodically verify project destination links"
-status: now
+status: scheduled
 area: infra
-due: null
+due: 2026-12-28
 updated: 2026-12-21
 owner: agent
-brief: "Verify the 22 remaining live project links after removing the retired Image to PDF card."
+brief: "All 22 listed project links passed on December 21. The weekly check is active."
 refs:
   - "index.html"
   - "scripts/check-project-links.py"
@@ -43,3 +43,6 @@ Resume from this task if the hold or task changes: reconcile the Image to PDF ca
 ## December 21
 
 The audit found one broken destination among 23 links. The Image to PDF domain is retired, so the project card has been removed. The weekly check still visits every listed project. Run `python3 scripts/check-project-links.py` after deployment and verify all 22 remaining links.
+
+### December 21 result
+Fly deployed 8675032. The served HTML matched the release. At 390 and 1440 pixels the page showed all 22 links with no overflow or console errors. The installed weekly audit ran after deployment and recorded 22 working destinations and exit 0. At the next scheduled check, investigate any failed destination before changing a link.
