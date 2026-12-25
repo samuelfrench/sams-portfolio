@@ -1,11 +1,11 @@
 ---
 title: "List every business site in the portfolio"
-status: now
+status: done
 area: content
 due: null
 updated: 2026-12-25
 owner: agent
-brief: "Eleven sites were missing. Cards are added and grouped; verify the Fly release."
+brief: "Eleven missing sites were added and all 37 cards were grouped. Live since December 25."
 refs:
   - "index.html"
   - "styles.css"
@@ -25,3 +25,11 @@ Sam asked on December 25 for the portfolio to list all of his businesses.
 - The card fade-in delay used to grow with every card. It now depends only on the column, so the last cards do not wait several seconds.
 
 The weekly link check reads the links from the published page, so it covers the new sites without a separate list.
+
+## Result
+
+Fly deployed 5e033c7, and the served HTML, CSS and script match the commit. In headless Chromium at 1440, 1024 and 390 pixels the live page showed all 37 cards and 13 images, with no horizontal overflow and working group links. The only console error came from the test itself, which blocks Google Analytics.
+
+The link check passed 33 of 33 before the release. The first run after it reported one failed link without the test recording which one. Three more runs passed 33 of 33.
+
+Left as they were: the Coffee, Honey and RV cards still describe those sites partly in terms of search traffic or revenue, and the Cigar card icon is a chocolate bar.

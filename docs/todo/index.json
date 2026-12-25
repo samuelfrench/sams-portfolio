@@ -46,23 +46,6 @@
     "test": null
   },
   {
-    "path": "docs/todo/content/list-all-business-sites.md",
-    "slug": "list-all-business-sites",
-    "title": "List every business site in the portfolio",
-    "status": "now",
-    "area": "content",
-    "due": null,
-    "updated": "2026-12-25",
-    "owner": "agent",
-    "brief": "Eleven sites were missing. Cards are added and grouped; verify the Fly release.",
-    "refs": [
-      "index.html",
-      "styles.css",
-      "script.js"
-    ],
-    "test": "node --test scripts/check-instrumentation.test.mjs"
-  },
-  {
     "path": "docs/todo/content/portfolio-polish.md",
     "slug": "portfolio-polish",
     "title": "Refresh the portfolio’s featured project presentation",
@@ -94,6 +77,23 @@
     "test": null
   },
   {
+    "path": "docs/todo/done/content/list-all-business-sites.md",
+    "slug": "list-all-business-sites",
+    "title": "List every business site in the portfolio",
+    "status": "done",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-25",
+    "owner": "agent",
+    "brief": "Eleven missing sites were added and all 37 cards were grouped. Live since December 25.",
+    "refs": [
+      "index.html",
+      "styles.css",
+      "script.js"
+    ],
+    "test": "node --test scripts/check-instrumentation.test.mjs"
+  },
+  {
     "path": "docs/todo/done/content/pdf-merge-public-link.md",
     "slug": "pdf-merge-public-link",
     "title": "Reconcile the retired PDF Merge public link",
@@ -115,9 +115,9 @@
     "status": "scheduled",
     "area": "infra",
     "due": "2026-12-28",
-    "updated": "2026-12-21",
+    "updated": "2026-12-25",
     "owner": "agent",
-    "brief": "All 22 listed project links passed on December 21. The weekly check is active.",
+    "brief": "All 33 listed project links passed on December 25. The weekly check is active.",
     "refs": [
       "index.html",
       "scripts/check-project-links.py"

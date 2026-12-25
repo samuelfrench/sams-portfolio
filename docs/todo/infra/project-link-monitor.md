@@ -3,9 +3,9 @@ title: "Periodically verify project destination links"
 status: scheduled
 area: infra
 due: 2026-12-28
-updated: 2026-12-21
+updated: 2026-12-25
 owner: agent
-brief: "All 22 listed project links passed on December 21. The weekly check is active."
+brief: "All 33 listed project links passed on December 25. The weekly check is active."
 refs:
   - "index.html"
   - "scripts/check-project-links.py"
@@ -46,3 +46,7 @@ The audit found one broken destination among 23 links. The Image to PDF domain i
 
 ### December 21 result
 Fly deployed 8675032. The served HTML matched the release. At 390 and 1440 pixels the page showed all 22 links with no overflow or console errors. The installed weekly audit ran after deployment and recorded 22 working destinations and exit 0. At the next scheduled check, investigate any failed destination before changing a link.
+
+## December 25
+
+Eleven sites were added, so the published page now has 33 project links. The checker reads them from the page and needs no separate list. Five runs were made that day. Four passed 33 of 33, and one reported a single failed link that was not identified. The checker makes one attempt per link with a 16 second limit, so rerun it once before treating a lone failure as an outage.
