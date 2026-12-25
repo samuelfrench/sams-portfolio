@@ -50,3 +50,7 @@ Fly deployed 8675032. The served HTML matched the release. At 390 and 1440 pixel
 ## December 25
 
 Eleven sites were added, so the published page now has 33 project links. The checker reads them from the page and needs no separate list. Five runs were made that day. Four passed 33 of 33, and one reported a single failed link that was not identified. The checker makes one attempt per link with a 16 second limit, so rerun it once before treating a lone failure as an outage.
+
+## December 25 (domain move)
+
+The checker on the refresh branch reads the page from `https://samfrenchventures.com/`. The refreshed page adds a PDF Merge link and drops the AI Job Scheduler link.

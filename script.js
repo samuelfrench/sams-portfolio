@@ -38,66 +38,28 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Animate elements on scroll (Intersection Observer)
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
+    // Reveal cards as they scroll into view, unless the visitor asked for less motion
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                observer.unobserve(el);
+                el.classList.remove('reveal');
+                // Drop the stagger once shown so it does not delay hover effects
+                setTimeout(() => { el.style.transitionDelay = ''; }, 900);
+            });
+        }, { threshold: 0.05 });
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target);
-            }
+        document.querySelectorAll('.project-card, .timeline-item, .skill-category, .highlight').forEach(el => {
+            el.classList.add('reveal');
+            observer.observe(el);
         });
-    }, observerOptions);
 
-    // Observe project cards and other animatable elements
-    document.querySelectorAll('.project-card, .timeline-item, .skill-category, .highlight').forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-        observer.observe(el);
-    });
-
-    // Add visible class styles dynamically
-    const style = document.createElement('style');
-    style.textContent = `
-        .project-card.visible,
-        .timeline-item.visible,
-        .skill-category.visible,
-        .highlight.visible {
-            opacity: 1 !important;
-            transform: translateY(0) !important;
-        }
-    `;
-    document.head.appendChild(style);
-
-    // Stagger animation for cards
-    const cards = document.querySelectorAll('.project-card');
-    cards.forEach((card, index) => {
-        card.style.transitionDelay = `${(index % 3) * 0.1}s`;
-    });
-
-    // Typing effect for hero (optional enhancement)
-    const heroTitle = document.querySelector('.hero-title');
-    if (heroTitle) {
-        heroTitle.style.opacity = '0';
-        setTimeout(() => {
-            heroTitle.style.transition = 'opacity 0.8s ease';
-            heroTitle.style.opacity = '1';
-        }, 300);
+        document.querySelectorAll('.project-card').forEach((card, index) => {
+            card.style.transitionDelay = `${(index % 3) * 0.1}s`;
+        });
     }
-
-    // Add hover effects to skill tags
-    document.querySelectorAll('.skill-tag').forEach(tag => {
-        tag.addEventListener('mouseenter', function() {
-            this.style.transform = 'translateY(-3px) scale(1.02)';
-        });
-        tag.addEventListener('mouseleave', function() {
-            this.style.transform = 'translateY(0) scale(1)';
-        });
-    });
-
 });
+

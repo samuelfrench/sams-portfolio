@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
   <meta name="google-site-verification" content="0W-iG7MlkrUAjaOaM3S4mb5sHTEpsFlwQ_rqTRyGXn8" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W350TLWYLT"></script>
@@ -9,7 +10,7 @@
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', 'G-W350TLWYLT');
-    if (window.location.hostname === 'sams-portfolio.fly.dev') {
+    if (['samfrenchventures.com', 'sams-portfolio.fly.dev'].indexOf(window.location.hostname) !== -1) {
       window.addEventListener('error', function () {
         gtag('event', 'JS Error', { event_category: 'Error', non_interaction: true });
       });
@@ -18,30 +19,79 @@
       });
     }
   </script>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sam French | Software Engineer Building AI Products</title>
-    <link rel="canonical" href="https://sams-portfolio.fly.dev/">
-    <meta name="description" content="Portfolio of Sam French - software engineer building AI systems, automation tools, search products, and deployed revenue experiments end to end.">
+    <title>Sam French | Software engineer in Austin</title>
+    <link rel="canonical" href="https://samfrenchventures.com/">
+    <meta name="description" content="I&#x27;m Sam French, a software engineer in Austin. These are websites, AI tools and browser games I built, with links to the live ones.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sam French">
+    <meta property="og:url" content="https://samfrenchventures.com/">
+    <meta property="og:title" content="Sam French | Software engineer in Austin">
+    <meta property="og:description" content="I&#x27;m Sam French, a software engineer in Austin. These are websites, AI tools and browser games I built, with links to the live ones.">
+    <meta property="og:image" content="https://samfrenchventures.com/assets/share.png?v=20261225b">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sam French: I build websites, AI tools and browser games. samfrenchventures.com, with four project screenshots.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sam French | Software engineer in Austin">
+    <meta name="twitter:description" content="I&#x27;m Sam French, a software engineer in Austin. These are websites, AI tools and browser games I built, with links to the live ones.">
+    <meta name="twitter:image" content="https://samfrenchventures.com/assets/share.png?v=20261225b">
+    <meta name="twitter:image:alt" content="Sam French: I build websites, AI tools and browser games. samfrenchventures.com, with four project screenshots.">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://samfrenchventures.com/#sam",
+      "name": "Sam French",
+      "url": "https://samfrenchventures.com/",
+      "jobTitle": "Software engineer",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://github.com/samuelfrench"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://samfrenchventures.com/#website",
+      "url": "https://samfrenchventures.com/",
+      "name": "Sam French",
+      "description": "I'm Sam French, a software engineer in Austin. These are websites, AI tools and browser games I built, with links to the live ones.",
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://samfrenchventures.com/#sam"
+      }
+    }
+  ]
+}
+    </script>
+    <meta name="theme-color" content="#0d0c0b">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2311100e'/%3E%3Cpath d='M14 42h36v6H14zM16 16h13c7 0 11 3 11 9 0 4-2 7-6 8l9 15h-8l-8-14h-4v14h-7V16zm7 6v7h6c3 0 4-1 4-4 0-2-1-3-4-3h-6z' fill='%23f6c85f'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261225">
+    <link rel="stylesheet" href="styles.css?v=20261225e">
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main">
         <div class="nav-container">
-            <a href="#top" class="nav-logo">SF</a>
+            <a href="#top" class="nav-logo" aria-label="Sam French, back to top">SF</a>
             <ul class="nav-links" id="primary-navigation">
                 <li><a href="#about">About</a></li>
+                <li><a href="#ai">AI</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -53,86 +103,101 @@
     <header id="top" class="hero">
         <div class="hero-content">
             <div class="hero-text">
-                <p class="hero-greeting">Austin, TX - AI systems, automation, search</p>
+                <p class="hero-greeting">Austin, TX</p>
                 <h1 class="hero-name">Sam French</h1>
-                <h2 class="hero-title">Software engineer building AI products end to end.</h2>
-                <p class="hero-description">
-                    I ship full-stack products from first commit to production: Spring Boot and React apps,
-                    AI workflows, search-heavy content systems, desktop automation, and 3D browser games.
-                    The portfolio below mixes deployed products with a few current builds, and each project
-                    listed is owned directly by me.
-                </p>
-                <div class="hero-proof" aria-label="Portfolio highlights">
+                <h2 class="hero-title">Software engineer. I build websites, AI tools and browser games.</h2>
+                <p class="hero-description">Most of what's here is Spring Boot or React, plus some Python tools that run on my own Linux desktop.</p>
+                <div class="hero-proof" role="group" aria-label="Portfolio highlights">
                     <div class="proof-item">
-                        <span class="proof-value">20+</span>
-                        <span class="proof-label">production apps</span>
+                        <span class="proof-value">5</span>
+                        <span class="proof-label">sites I keep up to date</span>
                     </div>
                     <div class="proof-item">
-                        <span class="proof-value">607</span>
-                        <span class="proof-label">Zoom Auto tests</span>
+                        <span class="proof-value">808</span>
+                        <span class="proof-label">coffee city guides</span>
                     </div>
                     <div class="proof-item">
-                        <span class="proof-value">AI</span>
-                        <span class="proof-label">automation focus</span>
+                        <span class="proof-value">129</span>
+                        <span class="proof-label">BBQ city guides</span>
                     </div>
                 </div>
                 <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">See Projects</a>
+                    <a href="#projects" class="btn btn-primary">See projects</a>
                     <a href="#contact" class="btn btn-secondary">Contact</a>
                 </div>
             </div>
             <div class="hero-visual">
-                <div class="code-block">
-                    <div class="code-header">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                    </div>
-                    <pre><code><span class="keyword">const</span> <span class="variable">sam</span> = {
-  <span class="property">focus</span>: <span class="string">"AI products + automation"</span>,
-  <span class="property">stack</span>: [<span class="string">"Java"</span>, <span class="string">"Python"</span>, <span class="string">"React"</span>],
-  <span class="property">shipping</span>: <span class="string">"idea -> CI -> deploy -> iterate"</span>,
-  <span class="property">current</span>: <span class="string">"RV Appliance Code Atlas, Zoom Auto"</span>
-};</code></pre>
+                <div class="hero-shots" aria-hidden="true">
+                    <img class="hero-shot shot-a" src="assets/coffee-index.webp?v=20261225b" width="900" height="510" decoding="async" alt="">
+                    <img class="hero-shot shot-b" src="assets/3d-ninja-castle.webp?v=20261225b" width="900" height="510" decoding="async" alt="">
+                    <img class="hero-shot shot-c" src="assets/bbq-explorer.webp?v=20261225b" width="900" height="510" decoding="async" alt="">
+                    <img class="hero-shot shot-d" src="assets/petting-zoo.webp?v=20261225b" width="900" height="510" decoding="async" alt="">
                 </div>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <span>Scroll to explore</span>
-            <div class="scroll-arrow"></div>
-        </div>
     </header>
 
+    <main>
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
             <h2 class="section-title">About</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p class="about-intro">
-                        I build practical software with a bias toward shipping. Most of my recent work is
-                        solo-owned: product design, backend APIs, frontend UI, data pipelines, CI/CD,
-                        deployment, monitoring, and the follow-up fixes after users or crawlers find gaps.
-                    </p>
+                    <p class="about-intro">On my own projects I usually do the design, the code and the deploy myself. After that I watch the live site and fix what turns up.</p>
                     <div class="about-highlights">
                         <div class="highlight">
                             <span class="highlight-number">20+</span>
-                            <span class="highlight-label">Deployed<br>Applications</span>
+                            <span class="highlight-label">Deployed<br> Applications</span>
                         </div>
                         <div class="highlight">
                             <span class="highlight-number">6+</span>
-                            <span class="highlight-label">Years Full-Stack<br>Development</span>
+                            <span class="highlight-label">Years Full-Stack<br> Development</span>
                         </div>
                         <div class="highlight">
                             <span class="highlight-number">5+</span>
-                            <span class="highlight-label">Years Engineering<br>Management</span>
+                            <span class="highlight-label">Years Engineering<br> Management</span>
                         </div>
                     </div>
-                    <p>
-                        The common thread is ownership: build the system, make it measurable, put it in
-                        production, and keep improving it from real evidence instead of slideware.
-                    </p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How I use AI -->
+    <section id="ai" class="ai" aria-labelledby="ai-heading">
+        <div class="container">
+            <h2 class="section-title" id="ai-heading">How I use AI</h2>
+            <div class="ai-layout">
+                <div class="ai-text">
+                    <p>Claude Code is my main coding agent. A TODO.md in each active project carries context between sessions.</p>
+                    <ul class="ai-points">
+                        <li>Recurring work runs as scheduled jobs, mostly on my desktop. I <a href="https://samfrenchblog.com/2026/11/10/how-i-schedule-40-ai-jobs-and-budget-them-across-four-providers/" target="_blank" rel="noopener noreferrer">wrote about that setup</a> in November 2026.</li>
+                        <li>In my coffee recommender, <a href="https://samfrenchblog.com/2026/09/30/what-i-learned-putting-jev-a-typed-decision-model-in-production/" target="_blank" rel="noopener noreferrer">SQL enforces the hard limits</a>, because a model will rank whatever you give it.</li>
+                        <li>I <a href="https://samfrenchblog.com/2026/12/21/ai-evaluations-shadow-mode-llm-judge-human-labels/" target="_blank" rel="noopener noreferrer">wrote up how to test an AI feature's answers</a> against labels a person made by hand.</li>
+                    </ul>
+                </div>
+                <figure class="ai-flow">
+                    <ol>
+                        <li>
+                            <strong>Scheduled job on my desktop</strong>
+                            <span class="ai-chips"><span>log</span> <span>lock</span> <span>timeout</span> <span>STOP file</span></span>
+                        </li>
+                        <li>
+                            <strong>Agent does the work</strong>
+                            <span>It can make choices that are easy to undo.</span>
+                        </li>
+                        <li>
+                            <strong>Checks</strong>
+                            <span>Run the tests. For web work, look at the live page on desktop and mobile.</span>
+                        </li>
+                    </ol>
+                    <div class="ai-mine">
+                        <strong>Stays with me</strong>
+                        <span>Spending money, deleting data, and anything involving accounts or credentials.</span>
+                    </div>
+                    <figcaption>How I set up a scheduled job that uses an agent.</figcaption>
+                </figure>
             </div>
         </div>
     </section>
@@ -141,35 +206,35 @@
     <section id="projects" class="projects">
         <div class="container">
             <h2 class="section-title">Projects</h2>
-            <p class="section-subtitle">Websites, tools, AI automation, and games I built. Pick a group to jump to it.</p>
+            <p class="section-subtitle">Websites, tools, AI automation and games I built. Pick a group to jump to it.</p>
 
             <nav class="project-summary" aria-label="Project groups">
                 <a href="#guides">
                     <span class="summary-kicker">Guides and directories</span>
-                    <strong>Food, drink, hobby, and reference sites</strong>
+                    <strong>Food, drink, hobby and reference sites</strong>
                 </a>
                 <a href="#tools">
                     <span class="summary-kicker">Tools and products</span>
-                    <strong>Browser tools, web apps, and a planned marketplace</strong>
+                    <strong>Browser tools, web apps and one planned marketplace</strong>
                 </a>
                 <a href="#automation">
                     <span class="summary-kicker">AI automation</span>
-                    <strong>Desktop, voice, and multi-agent workflows</strong>
+                    <strong>Voice, meetings, usage tracking and planning</strong>
                 </a>
                 <a href="#games">
                     <span class="summary-kicker">Games and experiments</span>
-                    <strong>3D browser games and interactive scenes</strong>
+                    <strong>Browser games and 3D scenes</strong>
                 </a>
             </nav>
 
             <div id="guides" class="project-group">
                 <h3 class="project-group-title">Guides and directories</h3>
-                <p class="project-group-intro">City guides, reference pages, and searchable catalogs.</p>
+                <p class="project-group-intro">City guides, reference pages and searchable catalogs. They're also listed on one page at <a href="https://samfrenchsites.com">samfrenchsites.com</a>.</p>
                 <div class="projects-grid">
                 <!-- Coffee Explorer -->
-                <article class="project-card">
+                <article class="project-card lead">
                     <figure class="project-preview">
-                        <img src="assets/coffee-index.webp" width="900" height="510" loading="lazy" decoding="async" alt="Line chart of weekly U.S. specialty coffee bag prices from July to November 2026.">
+                        <img src="assets/coffee-index.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Line chart of weekly U.S. specialty coffee bag prices from July to November 2026.">
                         <figcaption><a href="https://mycoffeeexplorer.com/coffee-price-index">Specialty Bag Index</a> from My Coffee Explorer, November 29, 2026. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
                     </figure>
                     <div class="project-content">
@@ -180,28 +245,21 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">Coffee Explorer</h4>
-                        <p class="project-description">
-                            Coffee discovery platform with a large product database, mobile app work, city guides,
-                            newsletter workflows, and automated quality audits. Built as a revenue project with
-                            search traffic, ChatGPT referrals, and backlink outreach in mind.
-                        </p>
+                        <p class="project-description">Helps you find specialty coffee and the shops and roasters that sell it, with 808 city guides.</p>
                         <ul class="project-features">
-                            <li>Coffee product and shop directories with scheduled quality checks</li>
-                            <li>City guides, newsletter archives and a weekly U.S. specialty coffee price index</li>
-                            <li>Google OAuth, user portfolios, reviews, recommendations, and badges</li>
-                            <li>Expo mobile app path plus scraping and image-quality pipelines</li>
+                            <li>A weekly U.S. coffee bag price index, updated Sundays, with the data free to download (CC BY 4.0)</li>
+                            <li>Recommendations without an account; sign in to write reviews and earn badges</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://mycoffeeexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://mycoffeeexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Coffee Explorer</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- BBQ Explorer -->
-                <article class="project-card">
+                <article class="project-card featured">
                     <figure class="project-preview">
-                        <img src="assets/bbq-explorer.webp" width="900" height="510" loading="lazy" decoding="async" alt="BBQ Explorer home page, with a city search and the line “BBQ menus, hours and prices, quoted from each restaurant’s own site.”">
-                        <figcaption>BBQ Explorer home page, December 25, 2026.</figcaption>
+                        <img src="assets/bbq-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="BBQ Explorer home page, with a city search and the line “BBQ menus, hours and prices, quoted from each restaurant’s own site.”">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -210,28 +268,22 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">BBQ Explorer</h4>
-                        <p class="project-description">
-                            Barbecue restaurant guides for 129 U.S. cities, with menus, hours, and prices quoted
-                            from each restaurant's own site. Listings link to their sources and show the date each
-                            was read.
-                        </p>
+                        <p class="project-description">Barbecue restaurant guides for 129 U.S. cities. Menus, hours and published prices are quoted from restaurants' own sites, and each listing shows its source and the date it was read.</p>
                         <ul class="project-features">
-                            <li>City guides with address, style, price band, and hours for each restaurant</li>
-                            <li>Brisket Index that tracks retail brisket prices week by week</li>
-                            <li>Calendar of cook-offs and barbecue festivals by state</li>
-                            <li>Meat guide, gear picks, and a brisket cost calculator</li>
+                            <li>A Brisket Index of retail brisket prices, read weekly</li>
+                            <li>Cook-offs and barbecue festivals by state</li>
+                            <li>Meat guide, gear picks and a brisket cost calculator</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://mybbqexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://mybbqexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: BBQ Explorer</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Tea Explorer -->
-                <article class="project-card">
+                <article class="project-card featured">
                     <figure class="project-preview">
-                        <img src="assets/tea-explorer.webp" width="900" height="510" loading="lazy" decoding="async" alt="My Tea Explorer home page, showing counts of tea rooms, city guides and tea brand profiles.">
-                        <figcaption>Tea Explorer home page, December 25, 2026.</figcaption>
+                        <img src="assets/tea-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="My Tea Explorer home page, showing counts of tea rooms, city guides and tea brand profiles.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -241,19 +293,13 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">Tea Explorer</h4>
-                        <p class="project-description">
-                            Guides to 352 tea rooms and tea shops in 56 U.S. cities, plus profiles of 77 tea brands.
-                            Brewing pages give the water temperature, leaf weight, and steep time for each type of
-                            tea.
-                        </p>
+                        <p class="project-description">Find a tea room or tea shop in 56 U.S. cities. There are 352 listed, plus profiles of 77 brands.</p>
                         <ul class="project-features">
-                            <li>City guides covering tea houses, matcha bars, and loose-leaf shops</li>
-                            <li>Steeping chart, tea ratio calculator, and cold-brew ratios</li>
-                            <li>Loose Leaf Index of price per gram across 39 online vendors</li>
-                            <li>Tea quiz, glossary, and brewing articles</li>
+                            <li>Brewing pages give water temperature, leaf weight and steep time</li>
+                            <li>The Loose Leaf Index compares price per gram across 39 online vendors</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://myteaexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://myteaexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Tea Explorer</span></a>
                         </div>
                     </div>
                 </article>
@@ -261,8 +307,7 @@
                 <!-- Beer Explorer -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/beer-explorer.webp" width="900" height="510" loading="lazy" decoding="async" alt="My Beer Explorer home page, showing counts of breweries, city guides and brewery profiles.">
-                        <figcaption>Beer Explorer home page, December 25, 2026.</figcaption>
+                        <img src="assets/beer-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="My Beer Explorer home page, showing counts of breweries, city guides and brewery profiles.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -272,18 +317,13 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">Beer Explorer</h4>
-                        <p class="project-description">
-                            Guides to 670 breweries and taprooms in 62 U.S. cities, with 632 brewery profiles. The
-                            homebrewing section covers methods, gear lists, and common mistakes.
-                        </p>
+                        <p class="project-description">Guides to 670 breweries and taprooms in 62 U.S. cities, checked against each brewery's own site. There's a homebrewing section too.</p>
                         <ul class="project-features">
-                            <li>Listings checked against each brewery's own site</li>
-                            <li>Calculators for ABV, priming sugar, calories, and batch cost</li>
-                            <li>Homebrew Price Index built from 36 U.S. retailers</li>
-                            <li>Beer styles chart, off-flavor finder, and style quiz</li>
+                            <li>Calculators for ABV, priming sugar, calories and batch cost</li>
+                            <li>A homebrew supply price index from 36 U.S. retailers</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://mybeerexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://mybeerexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Beer Explorer</span></a>
                         </div>
                     </div>
                 </article>
@@ -291,8 +331,7 @@
                 <!-- Hot Sauce Explorer -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/hot-sauce-explorer.webp" width="900" height="510" loading="lazy" decoding="async" alt="Hot Sauce Explorer home page, with a city search and links to city guides.">
-                        <figcaption>Hot Sauce Explorer home page, December 25, 2026.</figcaption>
+                        <img src="assets/hot-sauce-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Hot Sauce Explorer home page, with a city search and links to city guides.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -302,18 +341,14 @@
                             <span class="tag">Node.js</span>
                         </div>
                         <h4 class="project-title">Hot Sauce Explorer</h4>
-                        <p class="project-description">
-                            Hot sauce guides for 56 U.S. cities, built from each maker's own published information.
-                            Sauce profiles list pepper base, heat level, bottle price, and where to buy it locally.
-                        </p>
+                        <p class="project-description">Hot sauce guides for 56 U.S. cities, written from what each maker publishes. Sauce pages give peppers and heat, and price and where to buy when the maker lists them.</p>
                         <ul class="project-features">
-                            <li>Festival listings and markets where hot sauce makers sell, by state</li>
-                            <li>Pepper Index built on weekly USDA grocery price reports</li>
-                            <li>Hot sauce recipe builder and batch cost calculator</li>
-                            <li>Scoville chart, fermentation chart, and sourced articles</li>
+                            <li>Festivals and markets by state</li>
+                            <li>Pepper Index from weekly USDA grocery price reports</li>
+                            <li>Recipe builder and batch cost calculator</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://hotsauceexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://hotsauceexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Hot Sauce Explorer</span></a>
                         </div>
                     </div>
                 </article>
@@ -321,8 +356,7 @@
                 <!-- Chopstick Compass -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/chopstick-compass.webp" width="900" height="510" loading="lazy" decoding="async" alt="Chopstick Compass home page, with a dish search and Chinese food city guides.">
-                        <figcaption>Chopstick Compass home page, December 25, 2026.</figcaption>
+                        <img src="assets/chopstick-compass.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Chopstick Compass home page, with a dish search and Chinese food city guides.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -332,27 +366,23 @@
                             <span class="tag">Node.js</span>
                         </div>
                         <h4 class="project-title">Chopstick Compass</h4>
-                        <p class="project-description">
-                            Guide to Chinese food with researched restaurants in 241 U.S. cities. City guides cover
-                            what to order, which places list delivery, and menu prices with the date each was read.
-                        </p>
+                        <p class="project-description">A guide to Chinese food with researched restaurants in 241 U.S. cities. City pages say what to order and give menu prices, each with the date it was read.</p>
                         <ul class="project-features">
-                            <li>Dish pages with region, heat level, and Chinese names</li>
-                            <li>Regional cuisine guides, including Sichuan and Cantonese</li>
-                            <li>Dumpling Price Index covering 126 U.S. cities</li>
-                            <li>Ordering guides for dim sum, hot pot, and Sichuan menus</li>
+                            <li>Dish pages with the Chinese name, region and heat level</li>
+                            <li>Dumpling Price Index covering 126 cities</li>
+                            <li>How to order at dim sum, hot pot or a Sichuan place</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://chopstickcompass.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://chopstickcompass.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Chopstick Compass</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Raw Honey Guide -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127855;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/raw-honey-guide.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Raw Honey Guide home page, with the heading “Discover Amazing Honey” beside a photo of a honey jar and honeycomb.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
@@ -361,28 +391,22 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">Raw Honey Guide</h4>
-                        <p class="project-description">
-                            Raw honey discovery and education platform with variety pages, local-source discovery,
-                            comparison pages, interactive tools, and SEO-focused content. Built to test whether a
-                            narrow underserved niche can earn durable search traffic.
-                        </p>
+                        <p class="project-description">For people who want to know what raw honey to buy and where. It covers 304 varieties and lists more than 1,500 local sources.</p>
                         <ul class="project-features">
-                            <li>304 honey varieties, 1,500+ local listings, and 92 learning guides</li>
-                            <li>Comparison pages, best-for pages, quiz flow, and embeddable tools</li>
-                            <li>Pre-rendered SEO routes with sitemap/RSS and GSC monitoring</li>
-                            <li>Distribution drafts for seasonal honey and pollinator topics</li>
+                            <li>210 learning guides</li>
+                            <li>Comparisons, a quiz and tools you can embed on your own site</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://rawhoneyguide.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://rawhoneyguide.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Raw Honey Guide</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- AI Cigar Explorer -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127851;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/ai-cigar-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="AI Cigar Explorer home page, with a city search for cigar lounges over a photo of a lounge.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
@@ -391,28 +415,23 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">AI Cigar Explorer</h4>
-                        <p class="project-description">
-                            Cigar discovery and content platform with a ratings catalog, city lounge guides,
-                            price comparisons, and articles. The project emphasizes structured
-                            catalog imports, SEO coverage, and consumer-facing recommendation flows.
-                        </p>
+                        <p class="project-description">Search ratings for 3,297 cigars and compare up to four side by side.</p>
                         <ul class="project-features">
-                            <li>3,297 rated cigars, 153 city lounge guides, and 50 state guides</li>
-                            <li>Side-by-side cigar comparison and dated prices from 11 U.S. retailers</li>
-                            <li>AI recommendations, personality quiz, filtering, and lounge guides</li>
-                            <li>Catalog-import pipeline with source-backed rating batches</li>
+                            <li>Dated prices from 11 U.S. retailers</li>
+                            <li>Lounge guides for 153 cities and 50 states</li>
+                            <li>A taste quiz and a recommendations page</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://aicigarexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://aicigarexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: AI Cigar Explorer</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Mushroom Explorer -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127812;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/mushroom-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Mushroom Explorer home page, comparing a product that states its beta-glucan percentage with one that does not.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
@@ -421,19 +440,13 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">Mushroom Explorer</h4>
-                        <p class="project-description">
-                            Safety-first mushroom discovery platform with species pages, recipes, comparison pages,
-                            foraging guides, and a crawler-aware SEO pipeline. The project blends structured
-                            content generation with production validation and source-backed safety refreshes.
-                        </p>
+                        <p class="project-description">Compares functional-mushroom supplements by the beta-glucan stated on the label or lab report. If a product doesn't disclose it, the page says so.</p>
                         <ul class="project-features">
-                            <li>157 species, 162 recipes, 182 articles, and 155 comparisons</li>
-                            <li>993 state guides plus seasonal and habitat guide systems</li>
-                            <li>AI identifier, interactive foraging map, and image-backed gallery browse</li>
-                            <li>2,600+ live sitemap URLs with safety-first crawler checks</li>
+                            <li>46 products, downloadable as CSV or JSON (CC BY 4.0)</li>
+                            <li>Value indexes for lion's mane, reishi and cordyceps, and a cost calculator</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://mushroomexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://mushroomexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Mushroom Explorer</span></a>
                         </div>
                     </div>
                 </article>
@@ -441,8 +454,7 @@
                 <!-- Toy & Trend Explorer -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/toy-trend-explorer.webp" width="900" height="510" loading="lazy" decoding="async" alt="Toy &amp; Trend Explorer home page, with tables of toy lines rising and cooling over 90 days.">
-                        <figcaption>Toy &amp; Trend Explorer home page, December 25, 2026.</figcaption>
+                        <img src="assets/toy-trend-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Toy &amp; Trend Explorer home page, with tables of toy lines rising and cooling over 90 days.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -451,19 +463,14 @@
                             <span class="tag">SQLite</span>
                         </div>
                         <h4 class="project-title">Toy &amp; Trend Explorer</h4>
-                        <p class="project-description">
-                            Toy trend tracker and directory of 3,131 independent toy, card, hobby, and comic shops
-                            in the U.S. The Fad Index follows interest in 40 toy and card lines using monthly
-                            Wikipedia pageviews.
-                        </p>
+                        <p class="project-description">Shows which toy and card lines are getting more or less attention, based on monthly Wikipedia pageviews for 40 of them. It also lists 3,131 independent toy, card, hobby and comic shops.</p>
                         <ul class="project-features">
-                            <li>Shop listings for 50 states and DC, plus 274 city guides</li>
-                            <li>Tables of the toy and card lines that are rising or cooling</li>
-                            <li>Price watch with dated prices for tracked products</li>
-                            <li>Recall list with links to official CPSC notices</li>
+                            <li>274 city guides</li>
+                            <li>Dated prices for tracked products</li>
+                            <li>Recalls, linked to the official CPSC notices</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://toytrendexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://toytrendexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Toy &amp; Trend Explorer</span></a>
                         </div>
                     </div>
                 </article>
@@ -471,8 +478,7 @@
                 <!-- Chicken Explorer -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/chicken-explorer.webp" width="900" height="510" loading="lazy" decoding="async" alt="Chicken Explorer home page, with links to breed profiles, the egg-color reference and gear.">
-                        <figcaption>Chicken Explorer home page, December 25, 2026.</figcaption>
+                        <img src="assets/chicken-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Chicken Explorer home page, with a photo of hens and links to breed, reference and gear guides.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -481,19 +487,12 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">Chicken Explorer</h4>
-                        <p class="project-description">
-                            Small reference site on chicken breeds, with 20 profiles that show the source behind
-                            each fact. Profiles cover egg color, eggs per year, and body weight from hatchery
-                            records.
-                        </p>
+                        <p class="project-description">A small reference on 20 chicken breeds for backyard keepers. Each profile shows where its egg and weight figures came from.</p>
                         <ul class="project-features">
-                            <li>20 breed profiles with fact records and source links</li>
-                            <li>Egg-color chart covering all 20 breeds</li>
-                            <li>Gift guide for backyard chicken keepers</li>
-                            <li>Only pages that pass a source audit are published</li>
+                            <li>One chart comparing egg color across all 20</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://chickenexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://chickenexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Chicken Explorer</span></a>
                         </div>
                     </div>
                 </article>
@@ -501,8 +500,7 @@
                 <!-- Seed/Garden Explorer -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/seed-garden-explorer.webp" width="900" height="510" loading="lazy" decoding="async" alt="Seed/Garden Explorer home page, showing a dated raised-bed plan in the Garden Workbench.">
-                        <figcaption>Seed/Garden Explorer home page, December 25, 2026.</figcaption>
+                        <img src="assets/seed-garden-explorer.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Seed/Garden Explorer Garden Workbench, showing a dated raised-bed plan and bed map.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -511,19 +509,14 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">Seed/Garden Explorer</h4>
-                        <p class="project-description">
-                            Garden planning site with a catalog of 103 vegetable, herb, flower, cover crop, and
-                            native plant varieties. The planner turns a season, bed size, and frost date into dated
-                            planting tasks.
-                        </p>
+                        <p class="project-description">Plan a garden: give it a season, bed size and frost date and it returns dated planting tasks.</p>
                         <ul class="project-features">
-                            <li>Planting calendar and frost planner by USDA zone</li>
-                            <li>108 regional planting guides based on local Extension timing</li>
-                            <li>Raised-bed spacing, soil prep, and seed-starting tools</li>
-                            <li>Problem finder for leaf damage, wilting, and failed seedlings</li>
+                            <li>103 vegetable, herb, flower, cover crop and native varieties</li>
+                            <li>108 regional guides that follow local Extension timing</li>
+                            <li>A problem finder for leaf damage, wilting and failed seedlings</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://seedgardenexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://seedgardenexplorer.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Seed/Garden Explorer</span></a>
                         </div>
                     </div>
                 </article>
@@ -531,8 +524,7 @@
                 <!-- RV Appliance Code Atlas -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/rv-code-atlas.webp" width="900" height="510" loading="lazy" decoding="async" alt="RV Appliance Code Atlas home page, showing its manufacturer-source focus and code tables.">
-                        <figcaption>RV Appliance Code Atlas home page, December 1, 2026.</figcaption>
+                        <img src="assets/rv-code-atlas.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="RV Appliance Code Atlas home page, with code counts and a search by brand, model, code or symptom.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -542,29 +534,22 @@
                             <span class="tag">SEO</span>
                         </div>
                         <h4 class="project-title">RV Appliance Code Atlas</h4>
-                        <p class="project-description">
-                            Free, source-backed RV appliance fault-code and symptom lookup for owners preparing
-                            for safe service calls. Built as a traffic-first niche site with strict official-source
-                            validation, automated indexing, and safety boundaries around gas, electrical, generator,
-                            refrigerant, rooftop, and control-board work.
-                        </p>
+                        <p class="project-description">Free fault-code lookup for RV owners, to use before calling for service. Every answer links to the manufacturer's manual or support page.</p>
                         <ul class="project-features">
-                            <li>Fault-code lookup by appliance and model, with owner-safe symptom guides</li>
-                            <li>Links to manufacturer manuals or support pages on each answer</li>
-                            <li>Prerendered model pages, sitemap and search indexing automation</li>
-                            <li>Route53 permanent domain, Fly deploys, and desktop/mobile Playwright verification</li>
+                            <li>Search by appliance, model or symptom</li>
+                            <li>Static site on S3 and CloudFront, checked with Playwright on desktop and mobile</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://rvappliancefaultcodes.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://rvappliancefaultcodes.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: RV Appliance Code Atlas</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- DevTools AI -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#129302;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/devtools-ai.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="DevTools AI comparison table of GitHub Copilot and Cursor, with price, rating and category winners.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
@@ -573,28 +558,22 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">DevTools AI</h4>
-                        <p class="project-description">
-                            Comprehensive directory of 190+ AI developer tools across 10 categories. Features tool
-                            comparison, releases tracking, and evolution analysis showing AI tool capabilities
-                            over time.
-                        </p>
+                        <p class="project-description">A directory of 190+ AI developer tools in 10 categories.</p>
                         <ul class="project-features">
-                            <li>190+ AI tools: code gen, testing, DevOps, security</li>
-                            <li>Side-by-side tool comparison feature</li>
-                            <li>Releases timeline and upcoming tools tracker</li>
-                            <li>AI evolution scatter chart visualization</li>
+                            <li>Side-by-side comparison</li>
+                            <li>Release timeline, and a scatter chart of each tool's autonomy against its range of features</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://devtools-ai.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://devtools-ai.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: DevTools AI</span></a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Marketing AI -->
+                <!-- Marketing AI Tools -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128200;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/marketing-ai-tools.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Marketing AI Tools comparison of Jasper and Copy.ai, with priority sliders and a recommended pick.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
@@ -603,19 +582,13 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">Marketing AI Tools</h4>
-                        <p class="project-description">
-                            AI tool directory for marketers featuring 100 tools across content writing, SEO,
-                            social media, email, analytics, and more. Includes comparison builder with weighted
-                            scoring and personality quiz for tool recommendations.
-                        </p>
+                        <p class="project-description">130 AI tools for marketers in 10 categories. The reviews are AI-written and the site says so.</p>
                         <ul class="project-features">
-                            <li>100 AI marketing tools across 10 categories</li>
-                            <li>Compare builder with customizable weights</li>
-                            <li>AI Tool Matchmaker personality quiz</li>
-                            <li>Witty reviews and honest tool assessments</li>
+                            <li>Compare two to four tools with your own weights</li>
+                            <li>A five-question quiz that suggests tools</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://marketing-ai-tools.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://marketing-ai-tools.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Marketing AI Tools</span></a>
                         </div>
                     </div>
                 </article>
@@ -624,13 +597,12 @@
 
             <div id="tools" class="project-group">
                 <h3 class="project-group-title">Tools and products</h3>
-                <p class="project-group-intro">Browser tools, web apps, and one marketplace that has not opened yet.</p>
+                <p class="project-group-intro">Browser tools and web apps.</p>
                 <div class="projects-grid">
                 <!-- How Much Is This Worth? -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/how-much-is-this-worth.webp" width="900" height="510" loading="lazy" decoding="async" alt="How Much Is This Worth home page, with an upload button under the heading “What is it worth?”">
-                        <figcaption>How Much Is This Worth? home page, December 25, 2026.</figcaption>
+                        <img src="assets/how-much-is-this-worth.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="How Much Is This Worth home page, with an upload button under the heading “What is it worth?”">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -640,19 +612,14 @@
                             <span class="tag">Workers AI</span>
                         </div>
                         <h4 class="project-title">How Much Is This Worth?</h4>
-                        <p class="project-description">
-                            Upload a photo of an everyday object and get an AI identification with an estimated U.S.
-                            resale range. Each result lists the visible clues, the assumptions, and what the photo
-                            cannot show.
-                        </p>
+                        <p class="project-description">Upload a photo of something you own and get an AI identification with a U.S. resale range. It also tells you what it assumed and what the photo can't show.</p>
                         <ul class="project-features">
-                            <li>Add condition, size, or maker to update an estimate</li>
-                            <li>Photo metadata removed and detected faces blurred before analysis</li>
-                            <li>Photos reviewed by hand before they appear in the community</li>
-                            <li>Donation value calculator that cites published charity guides</li>
+                            <li>Photo metadata is removed and detected faces are blurred before analysis</li>
+                            <li>I review photos by hand before they appear in the community</li>
+                            <li>A donation value calculator that cites published charity guides</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://howmuchworth.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://howmuchworth.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: How Much Is This Worth?</span></a>
                         </div>
                     </div>
                 </article>
@@ -660,8 +627,7 @@
                 <!-- ModelSieve -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/modelsieve.webp" width="900" height="510" loading="lazy" decoding="async" alt="ModelSieve home page, with the heading “Compare AI models by capability and API price”.">
-                        <figcaption>ModelSieve home page, December 25, 2026.</figcaption>
+                        <img src="assets/modelsieve.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="ModelSieve home page, with the heading “Compare AI models by capability and API price” and three leading models.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -671,19 +637,13 @@
                             <span class="tag">Tailwind CSS</span>
                         </div>
                         <h4 class="project-title">ModelSieve</h4>
-                        <p class="project-description">
-                            AI model comparison site that puts capability scores for 263 models next to official API
-                            prices for 37 of them. Scores come from Epoch AI, and the data is a snapshot from
-                            December 2, 2026.
-                        </p>
+                        <p class="project-description">Puts AI capability scores next to official API prices, so you can see what you'd pay. Scores for 263 models come from Epoch AI; 37 have prices.</p>
                         <ul class="project-features">
-                            <li>Chart of model capability against output price</li>
-                            <li>Calculator for the monthly cost of a token workload</li>
-                            <li>Sortable benchmark leaderboards</li>
-                            <li>Source links behind the scores and prices</li>
+                            <li>Monthly cost calculator for your token volume</li>
+                            <li>The data is a December 2, 2026 snapshot and isn't updated now</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://modelsieve.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://modelsieve.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: ModelSieve</span></a>
                         </div>
                     </div>
                 </article>
@@ -691,8 +651,7 @@
                 <!-- Hand & Kin -->
                 <article class="project-card">
                     <figure class="project-preview">
-                        <img src="assets/hand-and-kin.webp" width="900" height="510" loading="lazy" decoding="async" alt="Hand &amp; Kin home page, which says the marketplace has not opened and there is no opening date.">
-                        <figcaption>Hand &amp; Kin home page, December 25, 2026.</figcaption>
+                        <img src="assets/hand-and-kin.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Hand &amp; Kin home page, which says the marketplace has not opened and there is no opening date.">
                     </figure>
                     <div class="project-content">
                         <div class="project-tags">
@@ -702,57 +661,47 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">Hand &amp; Kin</h4>
-                        <p class="project-description">
-                            Planned marketplace for handmade goods from independent makers. It has not opened and
-                            has no opening date. For now the site explains the idea and takes email signups.
-                        </p>
+                        <p class="project-description">A planned marketplace for handmade goods from independent makers. It hasn't opened and there's no opening date.</p>
                         <ul class="project-features">
-                            <li>Email list for people who want to hear if it opens</li>
-                            <li>Planned fees and maker review process, published in advance</li>
-                            <li>Etsy fee audit tool for sellers</li>
-                            <li>Articles on craft traditions and handmade work</li>
+                            <li>You can leave your email, and read the planned fees and maker review process</li>
+                            <li>Sellers can already use the Etsy fee audit tool</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://handandkin.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://handandkin.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Hand &amp; Kin</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Arbor Hub -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127794;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/arbor-hub.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="ArborHub home page, asking for a tree photo to estimate Texas tree removal cost.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
-                            <span class="tag">React Native</span>
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
                             <span class="tag">Spring Boot</span>
                             <span class="tag">PostgreSQL</span>
                             <span class="tag">AI</span>
                         </div>
                         <h4 class="project-title">Arbor Hub</h4>
-                        <p class="project-description">
-                            Mobile-first SaaS platform for tree service businesses. Features AI-powered photo
-                            estimates, CRM, scheduling, and invoicing. Designed for small operators (1-5 crews)
-                            at an affordable $39.99/month flat fee.
-                        </p>
+                        <p class="project-description">Texas homeowners upload a photo of a tree and get a price range for the work. It's free. The range isn't a bid.</p>
                         <ul class="project-features">
-                            <li>AI photo estimates for instant job quotes</li>
-                            <li>CRM with customer and job management</li>
-                            <li>Scheduling and crew assignment</li>
-                            <li>Invoicing with Stripe payment processing</li>
+                            <li>Price pages for 30 Texas cities</li>
+                            <li>A request goes to one local tree company</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://myarborhub.com" class="project-link" target="_blank" rel="noopener noreferrer">Website</a>
+                            <a href="https://myarborhub.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Arbor Hub</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- AI Christmas Gift Finder -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127876;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/ai-christmas-gift-finder.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="AI Christmas Gift Finder on its budget step, with 150 dollars entered.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
@@ -762,28 +711,23 @@
                             <span class="tag">PostgreSQL</span>
                         </div>
                         <h4 class="project-title">AI Christmas Gift Finder</h4>
-                        <p class="project-description">
-                            AI-powered Christmas shopping assistant that generates personalized gift recommendations.
-                            Multi-step wizard collects recipient profiles and budget, then uses Groq AI to suggest
-                            perfect gifts with Amazon links and confidence scores.
-                        </p>
+                        <p class="project-description">Describe the people you're shopping for and your budget, and it suggests gifts with Amazon search links.</p>
                         <ul class="project-features">
-                            <li>AI-powered gift recommendations with Llama 3.3 70B</li>
-                            <li>Immediate suggestions as you type recipient profiles</li>
-                            <li>Shopping list export and save functionality</li>
-                            <li>Festive theme with animated snowfall</li>
+                            <li>Suggestions through Groq (gpt-oss-120b)</li>
+                            <li>Save, copy or download the shopping list</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://christmasgiftai.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://christmasgiftai.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: AI Christmas Gift Finder</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- ScrubPII -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128274;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/scrubpii.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="ScrubPII browser demo replacing the email, phone, card and ID numbers in invented sample text with tokens.">
+                        <figcaption>Invented data.</figcaption>
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">React</span>
@@ -792,28 +736,23 @@
                             <span class="tag">LLM</span>
                         </div>
                         <h4 class="project-title">ScrubPII</h4>
-                        <p class="project-description">
-                            PII redaction proxy for LLM APIs. Scrub personally identifiable information
-                            from prompts before they reach Claude or other LLMs, then restore PII in
-                            responses. Supports GDPR/CCPA data minimization requirements.
-                        </p>
+                        <p class="project-description">A demo of swapping personal data for tokens before a prompt goes to an AI model. It runs in your browser, and there's a waitlist for an API that doesn't exist yet.</p>
                         <ul class="project-features">
-                            <li>Detects emails, SSNs, phones, names, addresses</li>
-                            <li>Drop-in proxy - change one URL to integrate</li>
-                            <li>No data persistence - PII never stored</li>
-                            <li>Interactive demo showing tokenization flow</li>
+                            <li>Matches emails, US phone numbers, SSN-like and card-like numbers, and some names and dates</li>
+                            <li>The AI reply in the demo is simulated</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://scrubpii.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://scrubpii.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: ScrubPII</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- AI Job Scheduler -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128337;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/ai-job-scheduler.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="AI Job Scheduler home page, with an illustrative dashboard listing scheduled jobs.">
+                        <figcaption>Illustrative dashboard.</figcaption>
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
@@ -822,58 +761,39 @@
                             <span class="tag">Claude API</span>
                         </div>
                         <h4 class="project-title">AI Job Scheduler</h4>
-                        <p class="project-description">
-                            Full-stack scheduling application for autonomous AI jobs. Schedule Claude API tasks
-                            on cron schedules, get AI-generated summaries, and track costs. Features a visual
-                            cron builder, secure AES-256 encrypted API key storage, and beautiful dashboard.
-                        </p>
+                        <p class="project-description">A prototype for running Claude API jobs on a cron schedule. I'm not working on it now.</p>
                         <ul class="project-features">
-                            <li>Visual cron builder - no syntax knowledge needed</li>
-                            <li>AES-256-GCM encrypted API key storage</li>
-                            <li>AI-powered output summaries</li>
-                            <li>Cost tracking with token usage analytics</li>
+                            <li>Visual cron builder</li>
+                            <li>API keys stored with AES-256-GCM</li>
+                            <li>Token and cost tracking</li>
                         </ul>
-                        <div class="project-links">
-                            <a href="https://ai-job-scheduler-sam.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
-                        </div>
                     </div>
                 </article>
 
-                <!-- AI Meme Generator -->
+                <!-- Meme Generator -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128514;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/ai-meme-generator.webp?v=20261225c" width="900" height="510" loading="lazy" decoding="async" alt="Meme Generator with a finished two-buttons meme reading “Ship the feature” and “Fix the flaky test”.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Spring Boot</span>
                             <span class="tag">React</span>
                             <span class="tag">TypeScript</span>
-                            <span class="tag">Groq AI</span>
                         </div>
-                        <h4 class="project-title">AI Meme Generator</h4>
-                        <p class="project-description">
-                            Full-stack meme generator powered by Groq AI (Llama 3.3 70B). Enter any topic
-                            and the AI generates hilarious meme captions. Features 10 classic meme templates
-                            with real-time image generation and download.
-                        </p>
-                        <ul class="project-features">
-                            <li>AI-powered caption generation with Llama 3.3 70B</li>
-                            <li>10 classic meme templates (Drake, Distracted BF, etc.)</li>
-                            <li>Real-time meme preview with text overlay</li>
-                            <li>One-click download as PNG</li>
-                        </ul>
+                        <h4 class="project-title">Meme Generator</h4>
+                        <p class="project-description">Meme maker with 10 classic templates. Add your text, preview it, download a PNG.</p>
                         <div class="project-links">
-                            <a href="https://ai-meme-gen.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://ai-meme-gen.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Meme Generator</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- SquishImg -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128248;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/squishimg.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="SquishImg result showing a 2.8 MB image compressed to 88.8 KB, with a chart of each quality attempt.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">React</span>
@@ -881,28 +801,22 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">SquishImg</h4>
-                        <p class="project-description">
-                            Suite of 15 free browser-based image tools including compress, resize, crop, convert,
-                            HEIC to JPG, rotate, flip, blur, watermark, and more. 100% client-side processing -
-                            images never leave your device.
-                        </p>
+                        <p class="project-description">16 free image tools: compress, resize, crop, convert, HEIC to JPG and more.</p>
                         <ul class="project-features">
-                            <li>15 image tools in one place</li>
-                            <li>100% private - no server uploads required</li>
-                            <li>Supports all common image formats</li>
-                            <li>SEO-optimized for organic traffic</li>
+                            <li>Your images stay on your device</li>
+                            <li>Takes JPG, PNG, WebP and HEIC</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://squishimg.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://squishimg.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: SquishImg</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- DevToolbox -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128295;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/devtoolbox.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="DevToolbox JSON formatter with a sample order formatted and marked as valid JSON.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">React</span>
@@ -910,28 +824,22 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">DevToolbox</h4>
-                        <p class="project-description">
-                            Suite of 20 free developer tools including QR code generator, password generator,
-                            JSON formatter, regex tester, JWT decoder, diff checker, and more. All tools run
-                            100% client-side for privacy.
-                        </p>
+                        <p class="project-description">Compares prices and plans for AI, hosting, email and other online business tools.</p>
                         <ul class="project-features">
-                            <li>20 essential developer tools in one place</li>
-                            <li>100% private - no server processing</li>
-                            <li>JSON formatter, Base64, UUID, timestamps</li>
-                            <li>Regex tester, diff checker, hash generator</li>
+                            <li>Also has free utilities like a JSON formatter, regex tester, JWT decoder and diff checker</li>
+                            <li>The utilities run in your browser, except IP lookup, which calls an outside API</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://devtoolboxapp.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://devtoolboxapp.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: DevToolbox</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- PrintableSpark -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127775;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/printablespark.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="PrintableSpark maze generator showing a new easy maze with a print button.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">React</span>
@@ -939,28 +847,23 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">PrintableSpark</h4>
-                        <p class="project-description">
-                            Educational website for kids ages 3-8 with 10 interactive activities including
-                            word search, mazes, math practice, coloring pages, memory match, flashcards,
-                            letter tracing, and more. All puzzles generate client-side.
-                        </p>
+                        <p class="project-description">Free printables and learning games for kids ages 3-12.</p>
                         <ul class="project-features">
-                            <li>10 learning activities for young children</li>
-                            <li>Print-friendly worksheet generation</li>
-                            <li>Interactive games with progress tracking</li>
-                            <li>Mobile-friendly with touch support</li>
+                            <li>Math, reading, science and puzzles, including mazes and word searches</li>
+                            <li>Badge progress stays on the device</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://printablespark.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://printablespark.com" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: PrintableSpark</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- PDF Merge -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128209;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/pdf-merge.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="PDF Merge listing three selected files with page counts, a total of 10 pages and a Merge PDFs button.">
+                        <figcaption>Three sample files.</figcaption>
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">React</span>
@@ -969,17 +872,14 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">PDF Merge</h4>
-                        <p class="project-description">
-                            Free browser-based tool that combines multiple PDF files into one document.
-                            100% client-side processing with pdf-lib - files never leave your device.
-                            Features drag-and-drop, file reordering, and page count display.
-                        </p>
+                        <p class="project-description">Combine PDFs in your browser. The files aren't uploaded anywhere.</p>
                         <ul class="project-features">
-                            <li>100% private - no server uploads required</li>
-                            <li>Drag-and-drop with PDF reordering</li>
-                            <li>Shows page count for each file</li>
-                            <li>No file size limits or watermarks</li>
+                            <li>Drag to reorder, with a page count for each file</li>
+                            <li>No watermarks</li>
                         </ul>
+                        <div class="project-links">
+                            <a href="https://pdf-merge-muddy-leaf-4655.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: PDF Merge</span></a>
+                        </div>
                     </div>
                 </article>
                 </div>
@@ -987,13 +887,14 @@
 
             <div id="automation" class="project-group">
                 <h3 class="project-group-title">AI automation</h3>
-                <p class="project-group-intro">Local software for voice control, meetings, usage tracking, and planning.</p>
+                <p class="project-group-intro">Software that runs on my Linux desktop.</p>
                 <div class="projects-grid">
                 <!-- Verbal Direction -->
                 <article class="project-card featured">
-                    <div class="project-image">
-                        <div class="project-icon">&#127908;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/verbal-direction.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="The Verbal Direction desktop window with two sessions, one waiting on a question, a live output log and a listening indicator.">
+                        <figcaption>Sample sessions.</figcaption>
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Python</span>
@@ -1002,25 +903,21 @@
                             <span class="tag">Ollama</span>
                         </div>
                         <h4 class="project-title">Verbal Direction</h4>
-                        <p class="project-description">
-                            Voice-controlled Claude Code session manager. Manage multiple Claude terminals
-                            hands-free via headset with real-time speech-to-text, smart TTS response routing,
-                            and a full GUI dashboard for session management.
-                        </p>
+                        <p class="project-description">Lets me run several Claude Code terminals by voice through a headset.</p>
                         <ul class="project-features">
-                            <li>Faster-whisper STT + Piper neural TTS (CUDA accelerated)</li>
-                            <li>Ollama-based intelligent response classification</li>
-                            <li>Multi-session routing with xdotool keyboard injection</li>
-                            <li>PyQt6 dashboard with live audio levels and health monitoring</li>
+                            <li>faster-whisper for speech-to-text and Piper for speech, on the GPU</li>
+                            <li>A local Ollama model decides what to read back to me</li>
+                            <li>A PyQt6 dashboard shows audio levels and whether each part is running</li>
                         </ul>
                     </div>
                 </article>
 
                 <!-- Zoom Auto -->
                 <article class="project-card featured">
-                    <div class="project-image">
-                        <div class="project-icon">&#127909;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/zoom-auto.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="The Zoom Auto meeting dashboard showing a connected status, a Leave Meeting button and a live transcript with replies from the AI assistant.">
+                        <figcaption>Sample transcript.</figcaption>
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Python</span>
@@ -1029,25 +926,21 @@
                             <span class="tag">Voice Cloning</span>
                         </div>
                         <h4 class="project-title">Zoom Auto</h4>
-                        <p class="project-description">
-                            AI-powered autonomous Zoom meeting participant that listens, understands context,
-                            and responds in your cloned voice. Acts as a realistic stand-in during meetings
-                            with real-time transcription and smart turn-taking.
-                        </p>
+                        <p class="project-description">A voice assistant prototype that transcribes speech, decides when to reply and answers in a cloned voice. I built it to sit in Zoom meetings; that part is retired because Zoom limits its Meeting SDK to human use.</p>
                         <ul class="project-features">
-                            <li>Chatterbox zero-shot voice cloning (~470ms latency on RTX 4090)</li>
-                            <li>Claude-powered persona system trained on your communication style</li>
-                            <li>Project codebase indexing for technical discussion context</li>
-                            <li>Live WebSocket dashboard with transcript and decision log</li>
+                            <li>About 470ms to the first audio chunk on an RTX 4090</li>
+                            <li>Can build a speaking persona from transcripts, Slack exports and writing samples</li>
+                            <li>Live dashboard with the transcript</li>
                         </ul>
                     </div>
                 </article>
 
                 <!-- Claude Indicator -->
                 <article class="project-card featured">
-                    <div class="project-image">
-                        <div class="project-icon">&#128202;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/claude-indicator.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Two Claude Indicator panels showing usage limit bars, a 24-hour history graph, token rate charts and system readings.">
+                        <figcaption>Sample data.</figcaption>
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Python</span>
@@ -1055,25 +948,20 @@
                             <span class="tag">Desktop Widget</span>
                         </div>
                         <h4 class="project-title">Claude Indicator</h4>
-                        <p class="project-description">
-                            Translucent always-on-top desktop widget for Linux that displays Claude Code Max
-                            subscription usage in real time. Color-coded progress bars for rate limit windows
-                            with live countdown timers.
-                        </p>
+                        <p class="project-description">A small always-on-top Linux widget that shows how much of my Claude usage limits I've used.</p>
                         <ul class="project-features">
-                            <li>Real-time 5-hour and 7-day rate limit tracking</li>
-                            <li>Model-specific Opus/Sonnet utilization display</li>
-                            <li>Color-coded progress bars (green/yellow/orange/red)</li>
-                            <li>Auto-refresh with OAuth token management</li>
+                            <li>5-hour and 7-day windows with countdowns, plus per-model weekly limits when Claude reports them</li>
+                            <li>Bars go from green to red</li>
                         </ul>
                     </div>
                 </article>
 
                 <!-- Business Plan Refiner -->
                 <article class="project-card featured">
-                    <div class="project-image">
-                        <div class="project-icon">&#128200;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/business-plan-refiner.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="A report page listing business plan claims marked high, medium or low confidence beside counts of iterations and debate rounds.">
+                        <figcaption>Sample report.</figcaption>
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Java</span>
@@ -1082,16 +970,10 @@
                             <span class="tag">Multi-Agent</span>
                         </div>
                         <h4 class="project-title">Business Plan Refiner</h4>
-                        <p class="project-description">
-                            Multi-agent engine that iteratively refines business plans through adversarial
-                            Red/Blue team debate, parallel competing variants, and live web validation.
-                            Produces confidence-scored outputs with interactive HTML dashboards.
-                        </p>
+                        <p class="project-description">Has AI agents argue over a business plan. A red team attacks it and a blue team defends it. Three versions of the plan run in parallel and the best is merged.</p>
                         <ul class="project-features">
-                            <li>Adversarial multi-agent debate (Red/Blue teams)</li>
-                            <li>3 parallel competing plan variants, best merged</li>
-                            <li>Playwright live validation against real competitor sites</li>
-                            <li>Confidence scoring (HIGH/MEDIUM/LOW) with source citations</li>
+                            <li>Has Claude check each claim by web search, opening the sources it finds</li>
+                            <li>Marks each finding high, medium or low confidence, with sources</li>
                         </ul>
                     </div>
                 </article>
@@ -1100,13 +982,13 @@
 
             <div id="games" class="project-group">
                 <h3 class="project-group-title">Games and experiments</h3>
-                <p class="project-group-intro">Browser games, 3D scenes, and one Unity build.</p>
+                <p class="project-group-intro">Browser games, 3D scenes and one Unity project.</p>
                 <div class="projects-grid">
                 <!-- Cosmic Hole -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127756;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/cosmic-hole.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="Cosmic Hole in play, with a black hole among small objects, a leaderboard, missions and a minimap.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Three.js</span>
@@ -1115,28 +997,23 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">Cosmic Hole</h4>
-                        <p class="project-description">
-                            Addictive 3D browser game where you play as a black hole absorbing cosmic objects.
-                            Features fake multiplayer with AI competitors, combo system, daily challenges,
-                            cosmetic unlocks, and near-miss mechanics. Inspired by Agar.io, Hole.io, and Slither.io.
-                        </p>
+                        <p class="project-description">A 3D browser game where you're a black hole swallowing things in space, against 8 computer-controlled ones.</p>
                         <ul class="project-features">
-                            <li>8 AI black holes with flocking behavior</li>
-                            <li>Gravity trail skill-kill mechanic</li>
-                            <li>4 game modes: Classic, Endless, Zen, Daily</li>
-                            <li>Procedural audio with Web Audio API</li>
+                            <li>Endless mode, plus an Easy Mode for kids</li>
+                            <li>Your gravity trail knocks mass off bigger rivals</li>
+                            <li>Sound is generated with the Web Audio API</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://cosmic-hole.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://cosmic-hole.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Cosmic Hole</span></a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Freddy's Game -->
+                <!-- 3D Ninja Castle -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127918;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/3d-ninja-castle.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="A first-person view of a sword facing a red enemy and a grey enemy in a pine forest, with health, score and radar on screen.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Three.js</span>
@@ -1145,29 +1022,24 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">3D Ninja Castle</h4>
-                        <p class="project-description">
-                            Advanced 3D browser game featuring AI behavior trees, wave-based combat,
-                            and stunning post-processing effects. First-person melee combat with combo
-                            system and special abilities.
-                        </p>
+                        <p class="project-description">First-person melee combat against waves of enemies in a 3D castle.</p>
                         <ul class="project-features">
-                            <li>4 enemy types with AI behavior trees</li>
-                            <li>Post-processing: bloom, vignette, chromatic aberration</li>
-                            <li>GPU particle system and procedural audio</li>
-                            <li>164 comprehensive tests with Vitest</li>
+                            <li>4 enemy types driven by behavior trees</li>
+                            <li>Bloom, particles and generated sound</li>
+                            <li>202 Vitest tests</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://freddys-game.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
-                            <a href="https://github.com/samuelfrench/freddys-game" class="project-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://freddys-game.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: 3D Ninja Castle</span></a>
+                            <a href="https://github.com/samuelfrench/freddys-game" class="project-link" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">: 3D Ninja Castle</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Civil War: Line of Battle -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#9876;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/civil-war-line-of-battle.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="A top-down battlefield with orange infantry lines and artillery advancing toward blue Union units, with a minimap in the corner.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Phaser</span>
@@ -1175,28 +1047,21 @@
                             <span class="tag">Vite</span>
                         </div>
                         <h4 class="project-title">Civil War: Line of Battle</h4>
-                        <p class="project-description">
-                            2D strategy game featuring authentic Civil War line warfare mechanics.
-                            Command infantry units in tactical formations, manage morale and ammunition,
-                            and execute historical battle tactics.
-                        </p>
+                        <p class="project-description">A 2D strategy game about Civil War line infantry, built with Phaser 3.</p>
                         <ul class="project-features">
-                            <li>Authentic line infantry warfare mechanics</li>
-                            <li>Unit formation and tactical positioning</li>
-                            <li>Morale and ammunition management systems</li>
-                            <li>Built with Phaser 3 game framework</li>
+                            <li>You manage formations, morale and ammunition</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://civil-war-game.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://civil-war-game.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Civil War: Line of Battle</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Sam's Cactus Garden -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#127797;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/sams-cactus-garden.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="A 3D desert walk lined with cacti and a fence, with an information plaque above an organ pipe cactus.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Three.js</span>
@@ -1204,29 +1069,22 @@
                             <span class="tag">JavaScript</span>
                         </div>
                         <h4 class="project-title">Sam's Cactus Garden</h4>
-                        <p class="project-description">
-                            Interactive 3D botanical garden featuring 11 realistic cactus species.
-                            Walk through a virtual street lined with detailed cacti, each with
-                            museum-style plaques showing species information.
-                        </p>
+                        <p class="project-description">Walk down a virtual street in first person and look at 11 species of cactus. Get close and a plaque tells you what you're looking at.</p>
                         <ul class="project-features">
-                            <li>11 distinct cactus species with realistic 3D models</li>
-                            <li>Proximity-based information plaques</li>
-                            <li>First-person exploration controls</li>
-                            <li>Single-file deployment</li>
+                            <li>The whole thing is one HTML file</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://sams-cactus-garden.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
-                            <a href="https://github.com/samuelfrench/sams-cactus-garden" class="project-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://sams-cactus-garden.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Sam's Cactus Garden</span></a>
+                            <a href="https://github.com/samuelfrench/sams-cactus-garden" class="project-link" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">: Sam's Cactus Garden</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Petting Zoo -->
                 <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#128017;</div>
-                    </div>
+                    <figure class="project-preview">
+                        <img src="assets/petting-zoo.webp?v=20261225b" width="900" height="510" loading="lazy" decoding="async" alt="A fenced 3D field with sheep, pigs, rabbits and ducks, speech bubbles, and a message reading Clover loves pets.">
+                    </figure>
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Three.js</span>
@@ -1234,28 +1092,18 @@
                             <span class="tag">JavaScript</span>
                         </div>
                         <h4 class="project-title">Petting Zoo</h4>
-                        <p class="project-description">
-                            Adorable interactive 3D petting zoo with 17 cute farm animals.
-                            Click animals to pet them and watch them bounce with joy while
-                            hearts float up and speech bubbles show cute sayings.
-                        </p>
+                        <p class="project-description">A 3D petting zoo with 17 farm animals. Click one and it bounces, hearts float up and it says something.</p>
                         <ul class="project-features">
-                            <li>17 animals: sheep, bunnies, pigs, chickens, ducks, cows</li>
-                            <li>Speech bubbles with unique sayings per animal type</li>
-                            <li>Wandering AI with head movement and walking animations</li>
-                            <li>Petting interactions with hearts and bounce effects</li>
+                            <li>Sheep, bunnies, pigs, chickens, ducks and cows wander around</li>
                         </ul>
                         <div class="project-links">
-                            <a href="https://petting-zoo.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site</a>
+                            <a href="https://petting-zoo.fly.dev" class="project-link" target="_blank" rel="noopener noreferrer">Live Site<span class="visually-hidden">: Petting Zoo</span></a>
                         </div>
                     </div>
                 </article>
 
                 <!-- TowerStrike -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <div class="project-icon">&#9814;</div>
-                    </div>
+                <article class="project-card text-only">
                     <div class="project-content">
                         <div class="project-tags">
                             <span class="tag">Unity</span>
@@ -1264,16 +1112,11 @@
                             <span class="tag">Skillz</span>
                         </div>
                         <h4 class="project-title">TowerStrike</h4>
-                        <p class="project-description">
-                            Tower defense game designed for the Skillz real-money tournament platform.
-                            The project focuses on deterministic gameplay, anti-cheat boundaries,
-                            tournament scoring, and a clean path from prototype to competitive build.
-                        </p>
+                        <p class="project-description">A tower defense prototype designed for Skillz real-money tournaments. It's paused, and hasn't been built or released.</p>
                         <ul class="project-features">
-                            <li>58 C# scripts covering towers, enemies, waves, and economy logic</li>
-                            <li>Anti-cheat and deterministic scoring considerations for tournaments</li>
-                            <li>Financial modeling and platform/legal research for real-money play</li>
-                            <li>Current build, not yet live; Unity 2022.3 LTS target</li>
+                            <li>58 C# scripts, with deterministic scoring and anti-cheat code</li>
+                            <li>I researched the money and legal side of real-money play</li>
+                            <li>Targets Unity 2022.3 LTS</li>
                         </ul>
                     </div>
                 </article>
@@ -1285,53 +1128,48 @@
     <!-- Experience Section -->
     <section id="experience" class="experience">
         <div class="container">
-            <h2 class="section-title">Operating Range</h2>
-            <p class="section-subtitle">The work I tend to do well: own ambiguous systems, ship them, and keep them honest.</p>
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle">What I'm working on now and what I've done before.</p>
 
             <div class="experience-content">
                 <div class="timeline">
                     <div class="timeline-item">
-                        <div class="timeline-marker"></div>
+                        <div class="timeline-marker" aria-hidden="true"></div>
                         <div class="timeline-content">
                             <span class="timeline-date">Current focus</span>
-                            <h3 class="timeline-title">AI automation and product systems</h3>
-                            <p class="timeline-company">Local-first agents, voice tooling, search products, and revenue experiments</p>
+                            <h3 class="timeline-title">My content sites and the automation that runs them</h3>
+                            <p class="timeline-company">Coffee, honey, cigar, BBQ and tea</p>
                             <ul class="timeline-achievements">
-                                <li>Built Zoom Auto: a meeting participant with STT, VAD, LLM turn decisions, TTS, persona memory, and a web dashboard</li>
-                                <li>Built Verbal Direction for hands-free Claude Code session management with STT/TTS and PyQt6 controls</li>
-                                <li>Run production sites through GitHub Actions, Fly.io, Docker, health checks, and post-deploy verification</li>
+                                <li>Scheduled jobs keep events, prices and newsletters current and check for shops that have closed</li>
+                                <li>Deploys go through GitHub Actions to Fly.io with Docker and health checks, and I verify each release afterward</li>
                             </ul>
-                            <div class="performance-highlight">
-                                <h4>What this shows</h4>
-                                <p>Comfort with messy, cross-boundary systems where product behavior, model behavior, infrastructure, and UX all matter.</p>
-                            </div>
                         </div>
                     </div>
 
                     <div class="timeline-item">
-                        <div class="timeline-marker"></div>
+                        <div class="timeline-marker" aria-hidden="true"></div>
                         <div class="timeline-content">
                             <span class="timeline-date">Engineering background</span>
                             <h3 class="timeline-title">Full-stack engineering and technical leadership</h3>
                             <p class="timeline-company">Java, TypeScript, Python, React, Spring Boot, PostgreSQL, AWS, Docker</p>
                             <ul class="timeline-achievements">
                                 <li>6+ years building full-stack systems and 5+ years leading engineering teams</li>
-                                <li>Designed and shipped event-driven systems, REST APIs, dashboards, internal tools, and customer-facing apps</li>
-                                <li>Prefer measurable delivery: tests, linting, deploy gates, runtime checks, and production evidence</li>
+                                <li>I've designed and shipped event-driven systems, REST APIs, dashboards, internal tools and customer-facing apps</li>
+                                <li>I want tests, linting, deploy gates and runtime checks in place, and I still check production myself</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item">
-                        <div class="timeline-marker"></div>
+                        <div class="timeline-marker" aria-hidden="true"></div>
                         <div class="timeline-content">
-                            <span class="timeline-date">Product habit</span>
-                            <h3 class="timeline-title">Niche search and utility businesses</h3>
-                            <p class="timeline-company">Coffee, mushroom, cigar, honey, tree service, browser utilities</p>
+                            <span class="timeline-date">Side projects</span>
+                            <h3 class="timeline-title">Search sites and small tools</h3>
+                            <p class="timeline-company">Including tree service estimates and browser utilities</p>
                             <ul class="timeline-achievements">
-                                <li>Built multiple deployed vertical search products with catalog imports, content generation, and SEO validation</li>
-                                <li>Use narrow markets to test business models: affiliate traffic, lead generation, app submissions, and backlink outreach</li>
-                                <li>Maintain quality loops for stale data, crawler output, accessibility, runtime errors, and live endpoint behavior</li>
+                                <li>The search sites run on imported catalog data and generated content, and I check the SEO</li>
+                                <li>I use them to try affiliate links and lead forms in small markets</li>
+                                <li>I check them for stale data, accessibility problems, runtime errors and broken endpoints</li>
                             </ul>
                         </div>
                     </div>
@@ -1343,7 +1181,7 @@
     <!-- Skills Section -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2 class="section-title">Skills &amp; Technologies</h2>
+            <h2 class="section-title">Skills</h2>
 
             <div class="skills-grid">
                 <div class="skill-category">
@@ -1415,31 +1253,26 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Let's Connect</h2>
-            <p class="section-subtitle">Interested in working together or have a question?</p>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">Email me if you want to work together or have a question.</p>
 
             <div class="contact-content">
                 <div class="contact-links">
-                    <a href="mailto:samfrench@gmail.com" class="contact-link">
-                        <span class="contact-icon">&#9993;</span>
-                        <span>samfrench@gmail.com</span>
-                    </a>
-                    <a href="https://github.com/samuelfrench" class="contact-link" target="_blank" rel="noopener noreferrer">
-                        <span class="contact-icon">&#128187;</span>
-                        <span>github.com/samuelfrench</span>
-                    </a>
+                    <a href="mailto:samfrench@gmail.com" class="contact-link">samfrench@gmail.com</a>
+                    <a href="https://github.com/samuelfrench" class="contact-link" target="_blank" rel="noopener noreferrer">github.com/samuelfrench</a>
                 </div>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Sam French. Built with vanilla HTML, CSS, and JavaScript.</p>
+            <p>&copy; 2026 Sam French. Plain HTML, CSS and JavaScript.</p>
         </div>
     </footer>
 
-    <script src="script.js?v=20261225"></script>
+    <script src="script.js?v=20261225b"></script>
 </body>
 </html>

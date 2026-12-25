@@ -9,8 +9,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
-PORTFOLIO = "https://sams-portfolio.fly.dev/"
-USER_AGENT = "Sam French portfolio link audit (https://sams-portfolio.fly.dev/)"
+PORTFOLIO = "https://samfrenchventures.com/"
+USER_AGENT = "Sam French portfolio link audit (https://samfrenchventures.com/)"
 
 
 class ProjectLinks(HTMLParser):

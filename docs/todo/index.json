@@ -6,27 +6,11 @@
     "status": "now",
     "area": "analytics",
     "due": null,
-    "updated": "2026-12-01",
+    "updated": "2026-12-25",
     "owner": "agent",
     "brief": "Add the two events on the canonical host and verify payloads and the exact-host collector.",
     "refs": [
       "index.html"
-    ],
-    "test": null
-  },
-  {
-    "path": "docs/todo/content/featured-project-evidence.md",
-    "slug": "featured-project-evidence",
-    "title": "Show real examples from featured projects",
-    "status": "now",
-    "area": "content",
-    "due": null,
-    "updated": "2026-12-01",
-    "owner": "agent",
-    "brief": "Use screenshots captured from two owned live products.",
-    "refs": [
-      "index.html",
-      "styles.css"
     ],
     "test": null
   },
@@ -46,22 +30,6 @@
     "test": null
   },
   {
-    "path": "docs/todo/content/portfolio-polish.md",
-    "slug": "portfolio-polish",
-    "title": "Refresh the portfolio’s featured project presentation",
-    "status": "now",
-    "area": "content",
-    "due": null,
-    "updated": "2026-12-01",
-    "owner": "agent",
-    "brief": "Use recent verified product evidence and retain the existing visual style.",
-    "refs": [
-      "index.html",
-      "styles.css"
-    ],
-    "test": null
-  },
-  {
     "path": "docs/todo/done/ci/legacy-pages-build.md",
     "slug": "legacy-pages-build",
     "title": "Route legacy Pages builds through an explicit workflow",
@@ -73,6 +41,22 @@
     "brief": "GitHub Pages for this repo was removed on 2026-12-02 when the repo went private for 5 minutes; not restored. The old github.io path redirects to Fly from the user-site repo.",
     "refs": [
       ".github/workflows/fly-deploy.yml"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/done/content/featured-project-evidence.md",
+    "slug": "featured-project-evidence",
+    "title": "Show real examples from featured projects",
+    "status": "done",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-25",
+    "owner": "agent",
+    "brief": "Project cards now show real screenshots or sample views.",
+    "refs": [
+      "index.html",
+      "styles.css"
     ],
     "test": null
   },
@@ -107,6 +91,55 @@
       "index.html"
     ],
     "test": null
+  },
+  {
+    "path": "docs/todo/done/content/portfolio-polish.md",
+    "slug": "portfolio-polish",
+    "title": "Refresh the portfolio’s featured project presentation",
+    "status": "done",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-25",
+    "owner": "agent",
+    "brief": "Cards, pictures, copy and layout were refreshed and checked at five widths.",
+    "refs": [
+      "index.html",
+      "styles.css"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/done/infra/samfrenchventures-domain.md",
+    "slug": "samfrenchventures-domain",
+    "title": "samfrenchventures-domain: register and set up samfrenchventures.com",
+    "status": "done",
+    "area": "infra",
+    "due": null,
+    "updated": "2026-12-25",
+    "owner": "agent",
+    "brief": "Domain registered and serving the portfolio, with Fly certificates and no-mail records.",
+    "refs": [
+      "nginx.conf",
+      "index.html"
+    ],
+    "test": "node --test scripts/*.test.mjs"
+  },
+  {
+    "path": "docs/todo/infra/portfolio-refresh-deploy.md",
+    "slug": "portfolio-refresh-deploy",
+    "title": "Deploy the portfolio refresh and check it live",
+    "status": "now",
+    "area": "infra",
+    "due": null,
+    "updated": "2026-12-25",
+    "owner": "agent",
+    "brief": "Ship the portfolio-refresh-20261225 branch, then check the redirects, the page and Analytics.",
+    "refs": [
+      "index.html",
+      "nginx.conf",
+      "Dockerfile"
+    ],
+    "test": "node --test scripts/*.test.mjs"
   },
   {
     "path": "docs/todo/infra/project-link-monitor.md",
