@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Stagger animation for cards
     const cards = document.querySelectorAll('.project-card');
     cards.forEach((card, index) => {
-        card.style.transitionDelay = `${index * 0.1}s`;
+        card.style.transitionDelay = `${(index % 3) * 0.1}s`;
     });
 
     // Typing effect for hero (optional enhancement)

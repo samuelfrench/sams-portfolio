@@ -46,6 +46,23 @@
     "test": null
   },
   {
+    "path": "docs/todo/content/list-all-business-sites.md",
+    "slug": "list-all-business-sites",
+    "title": "List every business site in the portfolio",
+    "status": "now",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-25",
+    "owner": "agent",
+    "brief": "Eleven sites were missing. Cards are added and grouped; verify the Fly release.",
+    "refs": [
+      "index.html",
+      "styles.css",
+      "script.js"
+    ],
+    "test": "node --test scripts/check-instrumentation.test.mjs"
+  },
+  {
     "path": "docs/todo/content/portfolio-polish.md",
     "slug": "portfolio-polish",
     "title": "Refresh the portfolio’s featured project presentation",

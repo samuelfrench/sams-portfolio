@@ -463,16 +463,22 @@ section {
 
 .project-summary {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 14px;
     margin: -24px 0 42px;
 }
 
-.project-summary div {
+.project-summary a {
     border: 1px solid var(--border-color);
     border-radius: 8px;
     padding: 18px;
     background: rgba(255, 247, 232, 0.035);
+    text-decoration: none;
+    transition: border-color var(--transition-fast);
+}
+
+.project-summary a:hover {
+    border-color: var(--primary);
 }
 
 .summary-kicker {
@@ -489,6 +495,26 @@ section {
     display: block;
     color: var(--text-primary);
     line-height: 1.35;
+}
+
+.project-group {
+    scroll-margin-top: 96px;
+}
+
+.project-group + .project-group {
+    margin-top: 72px;
+}
+
+.project-group-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.project-group-intro {
+    color: var(--text-secondary);
+    margin-bottom: 24px;
 }
 
 .projects-grid {
@@ -896,7 +922,7 @@ section {
     }
 
     .project-summary {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -987,6 +1013,10 @@ section {
 @media (max-width: 480px) {
     .hero-cta {
         flex-direction: column;
+    }
+
+    .project-summary {
+        grid-template-columns: 1fr;
     }
 
     .btn {
