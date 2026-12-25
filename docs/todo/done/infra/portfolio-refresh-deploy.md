@@ -1,6 +1,6 @@
 ---
 title: "Deploy the portfolio refresh and check it live"
-status: now
+status: done
 area: infra
 due: null
 updated: 2026-12-25
@@ -22,3 +22,5 @@ After the deploy:
 - `/robots.txt`, `/sitemap.xml` and a missing path (404) behave as they did locally.
 - Check the page at desktop and phone widths, with the Analytics and ad hosts blocked.
 - Run `python3 scripts/check-project-links.py`. It now reads the links from samfrenchventures.com.
+
+**Result (2026-12-25, d78e575):** live. The apex returns 200; `www`, `sams-portfolio.fly.dev` and plain http redirect to it with the path kept; robots.txt, sitemap.xml and the 404 page behave. No page errors, broken images or sideways scroll at 1440 and 390 px. Google Analytics accepted a hit (204). All 33 project links return 200. The Analytics stream still names the old fly.dev address, which does not affect counting.

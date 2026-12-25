@@ -109,6 +109,23 @@
     "test": null
   },
   {
+    "path": "docs/todo/done/infra/portfolio-refresh-deploy.md",
+    "slug": "portfolio-refresh-deploy",
+    "title": "Deploy the portfolio refresh and check it live",
+    "status": "done",
+    "area": "infra",
+    "due": null,
+    "updated": "2026-12-25",
+    "owner": "agent",
+    "brief": "Ship the portfolio-refresh-20261225 branch, then check the redirects, the page and Analytics.",
+    "refs": [
+      "index.html",
+      "nginx.conf",
+      "Dockerfile"
+    ],
+    "test": "node --test scripts/*.test.mjs"
+  },
+  {
     "path": "docs/todo/done/infra/samfrenchventures-domain.md",
     "slug": "samfrenchventures-domain",
     "title": "samfrenchventures-domain: register and set up samfrenchventures.com",
@@ -121,23 +138,6 @@
     "refs": [
       "nginx.conf",
       "index.html"
-    ],
-    "test": "node --test scripts/*.test.mjs"
-  },
-  {
-    "path": "docs/todo/infra/portfolio-refresh-deploy.md",
-    "slug": "portfolio-refresh-deploy",
-    "title": "Deploy the portfolio refresh and check it live",
-    "status": "now",
-    "area": "infra",
-    "due": null,
-    "updated": "2026-12-25",
-    "owner": "agent",
-    "brief": "Ship the portfolio-refresh-20261225 branch, then check the redirects, the page and Analytics.",
-    "refs": [
-      "index.html",
-      "nginx.conf",
-      "Dockerfile"
     ],
     "test": "node --test scripts/*.test.mjs"
   },
