@@ -150,7 +150,7 @@
     "due": "2026-12-28",
     "updated": "2026-12-25",
     "owner": "agent",
-    "brief": "All 33 listed project links passed on December 25. The weekly check is active.",
+    "brief": "The page lists 27 project links since six closing sites were removed on December 25. The weekly check is active.",
     "refs": [
       "index.html",
       "scripts/check-project-links.py"

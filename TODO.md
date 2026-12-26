@@ -14,7 +14,7 @@
 
 ## Scheduled (by due date)
 
-- [ ] Periodically verify project destination links — All 33 listed project links passed on December 25. The weekly check is active. · due 2026-12-28 · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
+- [ ] Periodically verify project destination links — The page lists 27 project links since six closing sites were removed on December 25. The weekly check is active. · due 2026-12-28 · _infra_ · [details](docs/todo/infra/project-link-monitor.md)
 
 ## Next
 

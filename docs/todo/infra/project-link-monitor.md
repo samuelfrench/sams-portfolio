@@ -5,7 +5,7 @@ area: infra
 due: 2026-12-28
 updated: 2026-12-25
 owner: agent
-brief: "All 33 listed project links passed on December 25. The weekly check is active."
+brief: "The page lists 27 project links since six closing sites were removed on December 25. The weekly check is active."
 refs:
   - "index.html"
   - "scripts/check-project-links.py"
@@ -54,3 +54,7 @@ Eleven sites were added, so the published page now has 33 project links. The che
 ## December 25 (domain move)
 
 The checker on the refresh branch reads the page from `https://samfrenchventures.com/`. The refreshed page adds a PDF Merge link and drops the AI Job Scheduler link.
+
+## December 25 (six sites closing)
+
+Sam is closing ModelSieve, Chicken Explorer, AI Christmas Gift Finder, DevToolbox, Mushroom Explorer and RV Appliance Code Atlas. Their six cards and screenshots were removed before the sites go offline. The page now has 31 cards and 27 project links. DevTools AI is a different app and stays.
