@@ -3,7 +3,7 @@ title: "Periodically verify project destination links"
 status: scheduled
 area: infra
 due: 2026-12-28
-updated: 2026-12-25
+updated: 2026-12-26
 owner: agent
 brief: "The page lists 27 project links since six closing sites were removed on December 25. The weekly check is active."
 refs:
@@ -58,3 +58,7 @@ The checker on the refresh branch reads the page from `https://samfrenchventures
 ## December 25 (six sites closing)
 
 Sam is closing ModelSieve, Chicken Explorer, AI Christmas Gift Finder, DevToolbox, Mushroom Explorer and RV Appliance Code Atlas. Their six cards and screenshots were removed before the sites go offline. The page now has 31 cards and 27 project links. DevTools AI is a different app and stays.
+
+## December 26 (AI Job Scheduler closed)
+
+Sam approved closing AI Job Scheduler (decision item 46), and its app is deleted. Its card and screenshot were removed, as was done for the six sites. The card had no link, so the page still has 27 project links and now has 30 cards.
