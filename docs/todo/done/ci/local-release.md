@@ -14,3 +14,5 @@ test: "node --test scripts/check-instrumentation.test.mjs"
 Keep deployment credentials out of the local path. A local release needs separate verification on the serving host.
 
 The workflow checks the site before it reads the target. An unset variable selects Fly. With `SITE_DEPLOY_TARGET=local`, the workflow skips both Fly steps. Unknown targets fail the job. The target and the live site remain unchanged.
+
+The 3D Ninja Castle and Petting Zoo cards now use their samfrenchventures.com addresses. Both homepages and all eight files matched the existing releases over HTTPS. Desktop and touch checks passed before updating the links. Keep the old Fly addresses available for bookmarks.
