@@ -10,7 +10,7 @@ Source: `TODO.md` @ `2f46599` (6 `## ` sections). Produced by `node scripts/todo
 | S003 | 13-15 | Active Goal | [content/portfolio-polish.md](content/portfolio-polish.md) |  |
 | S004 | 16-21 | Current Follow-Ups | 4 files | split: one known-failure file per entry; heading kept in docs/todo/README.md |
 | S004 | 17-17 | Current Follow-Ups | [content/featured-project-evidence.md](content/featured-project-evidence.md) |  |
-| S004 | 18-18 | Current Follow-Ups | [infra/project-link-monitor.md](infra/project-link-monitor.md) |  |
+| S004 | 18-18 | Current Follow-Ups | [done/infra/project-link-monitor.md](done/infra/project-link-monitor.md) |  |
 | S004 | 19-19 | Current Follow-Ups | [content/linkedin-profile.md](content/linkedin-profile.md) |  |
 | S004 | 20-20 | Current Follow-Ups | [content/pdf-merge-public-link.md](content/pdf-merge-public-link.md) |  |
 | S005 | 22-25 | Completed | TODO-archive.md | retired (not a task) — archived verbatim |

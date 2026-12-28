@@ -24,9 +24,9 @@ Sam asked on December 25 for the portfolio to list all of his businesses.
 - Raw Honey Guide and AI Cigar Explorer had old counts. The Cigar card also listed recipes and mobile work that the live site does not have. Both now match the live sites.
 - The card fade-in delay used to grow with every card. It now depends only on the column, so the last cards do not wait several seconds.
 
-Later on December 25 six of these sites closed and their cards were removed. See `docs/todo/infra/project-link-monitor.md`.
+Later on December 25 six of these sites closed and their cards were removed. See `docs/todo/done/infra/project-link-monitor.md`.
 
-The weekly link check reads the links from the published page, so it covers the new sites without a separate list.
+The link checker reads the published page. Its weekly schedule is paused.
 
 ## Result
 

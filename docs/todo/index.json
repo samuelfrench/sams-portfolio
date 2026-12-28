@@ -141,6 +141,22 @@
     "test": "node --test scripts/*.test.mjs"
   },
   {
+    "path": "docs/todo/done/infra/project-link-monitor.md",
+    "slug": "project-link-monitor",
+    "title": "Periodically verify project destination links",
+    "status": "done",
+    "area": "infra",
+    "due": null,
+    "updated": "2026-12-27",
+    "owner": "agent",
+    "brief": "The weekly check is paused. Removed the retired Beer Explorer and PDF Merge links and kept both project cards.",
+    "refs": [
+      "index.html",
+      "scripts/check-project-links.py"
+    ],
+    "test": "node scripts/todo/build.mjs --check"
+  },
+  {
     "path": "docs/todo/done/infra/samfrenchventures-domain.md",
     "slug": "samfrenchventures-domain",
     "title": "samfrenchventures-domain: register and set up samfrenchventures.com",
@@ -155,21 +171,5 @@
       "index.html"
     ],
     "test": "node --test scripts/*.test.mjs"
-  },
-  {
-    "path": "docs/todo/infra/project-link-monitor.md",
-    "slug": "project-link-monitor",
-    "title": "Periodically verify project destination links",
-    "status": "scheduled",
-    "area": "infra",
-    "due": "2026-12-28",
-    "updated": "2026-12-26",
-    "owner": "agent",
-    "brief": "The page lists 27 project links since six closing sites were removed on December 25. The weekly check is active.",
-    "refs": [
-      "index.html",
-      "scripts/check-project-links.py"
-    ],
-    "test": "node scripts/todo/build.mjs --check"
   }
 ]

@@ -1,11 +1,11 @@
 ---
 title: "Periodically verify project destination links"
-status: scheduled
+status: done
 area: infra
-due: 2026-12-28
-updated: 2026-12-26
+due: null
+updated: 2026-12-27
 owner: agent
-brief: "The page lists 27 project links since six closing sites were removed on December 25. The weekly check is active."
+brief: "The weekly check is paused. Removed the retired Beer Explorer and PDF Merge links and kept both project cards."
 refs:
   - "index.html"
   - "scripts/check-project-links.py"
@@ -62,3 +62,9 @@ Sam is closing ModelSieve, Chicken Explorer, AI Christmas Gift Finder, DevToolbo
 ## December 26 (AI Job Scheduler closed)
 
 Sam approved closing AI Job Scheduler (decision item 46), and its app is deleted. Its card and screenshot were removed, as was done for the six sites. The card had no link, so the page still has 27 project links and now has 30 cards.
+
+## December 27
+
+The weekly check has been paused since December 25. The December 28 reminder was stale. The script is still available if the schedule resumes.
+
+Beer Explorer and PDF Merge are offline. Both cards keep their descriptions and screenshots. Removing the two Live Site links leaves 30 cards and 25 project links.
