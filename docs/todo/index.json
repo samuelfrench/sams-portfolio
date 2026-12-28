@@ -45,6 +45,21 @@
     "test": null
   },
   {
+    "path": "docs/todo/done/ci/local-release.md",
+    "slug": "local-release",
+    "title": "Keep the site checks when Fly deployments stop",
+    "status": "done",
+    "area": "ci",
+    "due": null,
+    "updated": "2026-12-27",
+    "owner": "agent",
+    "brief": "Run the same site tests for either deployment target. Default to Fly until cutover.",
+    "refs": [
+      ".github/workflows/fly-deploy.yml"
+    ],
+    "test": "node --test scripts/check-instrumentation.test.mjs"
+  },
+  {
     "path": "docs/todo/done/content/featured-project-evidence.md",
     "slug": "featured-project-evidence",
     "title": "Show real examples from featured projects",

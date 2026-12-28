@@ -1,0 +1,16 @@
+---
+title: "Keep the site checks when Fly deployments stop"
+status: done
+area: ci
+due: null
+updated: 2026-12-27
+owner: agent
+brief: "Run the same site tests for either deployment target. Default to Fly until cutover."
+refs:
+  - ".github/workflows/fly-deploy.yml"
+test: "node --test scripts/check-instrumentation.test.mjs"
+---
+
+Keep deployment credentials out of the local path. A local release needs separate verification on the serving host.
+
+The workflow checks the site before it reads the target. An unset variable selects Fly. With `SITE_DEPLOY_TARGET=local`, the workflow skips both Fly steps. Unknown targets fail the job. The target and the live site remain unchanged.

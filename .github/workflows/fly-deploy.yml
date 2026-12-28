@@ -11,15 +11,29 @@ on:
       - 'TODO*'
       - 'scripts/**'
       - '.github/workflows/todo.yml'
+      - '.github/workflows/fly-deploy.yml'
+permissions:
+  contents: read
 jobs:
   deploy:
-    name: Deploy app
+    name: Check site and deploy if Fly is active
     runs-on: ubuntu-latest
     concurrency: deploy-group    # optional: ensure only one action runs at a time
+    env:
+      SITE_DEPLOY_TARGET: ${{ vars.SITE_DEPLOY_TARGET || 'fly' }}
     steps:
       - uses: actions/checkout@v4
       - run: node --test scripts/check-instrumentation.test.mjs
-      - uses: superfly/flyctl-actions/setup-flyctl@master
-      - run: flyctl deploy --remote-only
+      - name: Check release target
+        run: |
+          case "$SITE_DEPLOY_TARGET" in
+            fly) ;;
+            local) echo "Checks passed for $GITHUB_SHA. Release separately on the serving host." ;;
+            *) echo "Unknown release target" >&2; exit 1 ;;
+          esac
+      - if: env.SITE_DEPLOY_TARGET == 'fly'
+        uses: superfly/flyctl-actions/setup-flyctl@master
+      - if: env.SITE_DEPLOY_TARGET == 'fly'
+        run: flyctl deploy --remote-only
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
