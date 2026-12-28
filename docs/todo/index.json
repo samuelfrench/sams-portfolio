@@ -147,9 +147,9 @@
     "status": "done",
     "area": "infra",
     "due": null,
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "owner": "agent",
-    "brief": "The weekly check is paused. Removed the retired Beer Explorer and PDF Merge links and kept both project cards.",
+    "brief": "The weekly check is paused. The portfolio has 29 cards and 24 project links.",
     "refs": [
       "index.html",
       "scripts/check-project-links.py"

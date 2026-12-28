@@ -3,9 +3,9 @@ title: "Periodically verify project destination links"
 status: done
 area: infra
 due: null
-updated: 2026-12-27
+updated: 2026-12-28
 owner: agent
-brief: "The weekly check is paused. Removed the retired Beer Explorer and PDF Merge links and kept both project cards."
+brief: "The weekly check is paused. The portfolio has 29 cards and 24 project links."
 refs:
   - "index.html"
   - "scripts/check-project-links.py"
@@ -68,3 +68,7 @@ Sam approved closing AI Job Scheduler (decision item 46), and its app is deleted
 The weekly check has been paused since December 25. The December 28 reminder was stale. The script is still available if the schedule resumes.
 
 Beer Explorer and PDF Merge are offline. Both cards keep their descriptions and screenshots. Removing the two Live Site links leaves 30 cards and 25 project links.
+
+## December 28
+
+Removed a retired tool’s card, link and screenshot. All 29 remaining cards match the previous page, with 24 project links.
