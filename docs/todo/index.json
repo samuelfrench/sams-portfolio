@@ -15,21 +15,6 @@
     "test": null
   },
   {
-    "path": "docs/todo/content/linkedin-profile.md",
-    "slug": "linkedin-profile",
-    "title": "Add Sam’s approved LinkedIn profile link",
-    "status": "waiting-sam",
-    "area": "content",
-    "due": null,
-    "updated": "2026-12-01",
-    "owner": "sam",
-    "brief": "Publish the exact profile URL when Sam chooses to list it.",
-    "refs": [
-      "index.html"
-    ],
-    "test": null
-  },
-  {
     "path": "docs/todo/done/ci/legacy-pages-build.md",
     "slug": "legacy-pages-build",
     "title": "Route legacy Pages builds through an explicit workflow",
@@ -72,6 +57,21 @@
     "refs": [
       "index.html",
       "styles.css"
+    ],
+    "test": null
+  },
+  {
+    "path": "docs/todo/done/content/linkedin-profile.md",
+    "slug": "linkedin-profile",
+    "title": "Add Sam’s approved LinkedIn profile link",
+    "status": "done",
+    "area": "content",
+    "due": null,
+    "updated": "2026-12-31",
+    "owner": "agent",
+    "brief": "Closed as not done December 31: optional and unanswered since May 30. Contact links stay email and GitHub.",
+    "refs": [
+      "index.html"
     ],
     "test": null
   },
